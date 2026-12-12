@@ -1,0 +1,1064 @@
+{
+  "banks": [
+    {
+      "id": "en",
+      "label": "美式英语",
+      "note": "听完整单词或短语，选出第一个元音。单元音在舌位图上，双元音在图下方。部分口音不区分 [ɑ] 和 [ɔ]。",
+      "items": [
+        {
+          "symbol": "i",
+          "clips": [
+            {
+              "url": "/vowel-listening/en-sheep.ogg",
+              "hint": "sheep",
+              "source": "https://commons.wikimedia.org/wiki/File:En-us-sheep.ogg",
+              "credit": "Dvortygirl · CC BY-SA 3.0"
+            }
+          ],
+          "isolated": [
+            {
+              "url": "/vowel-listening/en-0069-1.wav",
+              "source": "https://www.festvox.org/cmu_arctic/",
+              "credit": "BDL · CMU ARCTIC"
+            },
+            {
+              "url": "/vowel-listening/en-0069-2.wav",
+              "source": "https://www.festvox.org/cmu_arctic/",
+              "credit": "SLT · CMU ARCTIC"
+            },
+            {
+              "url": "/vowel-listening/en-0069-3.wav",
+              "source": "https://www.openslr.org/12/",
+              "credit": "LibriSpeech 2277 · LibriSpeech / CC BY 4.0"
+            },
+            {
+              "url": "/vowel-listening/en-0069-4.wav",
+              "source": "https://www.openslr.org/12/",
+              "credit": "LibriSpeech 2277 · LibriSpeech / CC BY 4.0"
+            }
+          ]
+        },
+        {
+          "symbol": "ɪ",
+          "clips": [
+            {
+              "url": "/vowel-listening/en-ship.ogg",
+              "hint": "ship",
+              "source": "https://commons.wikimedia.org/wiki/File:En-us-ship.ogg",
+              "credit": "Dvortygirl · CC BY-SA 3.0"
+            }
+          ],
+          "isolated": [
+            {
+              "url": "/vowel-listening/en-026a-1.wav",
+              "source": "https://www.festvox.org/cmu_arctic/",
+              "credit": "BDL · CMU ARCTIC"
+            },
+            {
+              "url": "/vowel-listening/en-026a-2.wav",
+              "source": "https://www.openslr.org/12/",
+              "credit": "LibriSpeech 2277 · LibriSpeech / CC BY 4.0"
+            }
+          ]
+        },
+        {
+          "symbol": "ɛ",
+          "clips": [
+            {
+              "url": "/vowel-listening/en-bed.ogg",
+              "hint": "bed",
+              "source": "https://commons.wikimedia.org/wiki/File:En-us-bed.ogg",
+              "credit": "Dvortygirl · CC BY-SA 3.0"
+            },
+            {
+              "url": "/vowel-listening/en-head.ogg",
+              "hint": "head",
+              "source": "https://commons.wikimedia.org/wiki/File:En-us-head.ogg",
+              "credit": "Dvortygirl（按素材页署名） · CC BY-SA 3.0"
+            }
+          ],
+          "isolated": [
+            {
+              "url": "/vowel-listening/en-025b-1.wav",
+              "source": "https://www.festvox.org/cmu_arctic/",
+              "credit": "BDL · CMU ARCTIC"
+            },
+            {
+              "url": "/vowel-listening/en-025b-2.wav",
+              "source": "https://www.festvox.org/cmu_arctic/",
+              "credit": "BDL · CMU ARCTIC"
+            },
+            {
+              "url": "/vowel-listening/en-025b-3.wav",
+              "source": "https://www.festvox.org/cmu_arctic/",
+              "credit": "SLT · CMU ARCTIC"
+            },
+            {
+              "url": "/vowel-listening/en-025b-4.wav",
+              "source": "https://www.openslr.org/12/",
+              "credit": "LibriSpeech 2277 · LibriSpeech / CC BY 4.0"
+            },
+            {
+              "url": "/vowel-listening/en-025b-5.wav",
+              "source": "https://www.openslr.org/12/",
+              "credit": "LibriSpeech 2277 · LibriSpeech / CC BY 4.0"
+            }
+          ]
+        },
+        {
+          "symbol": "æ",
+          "clips": [
+            {
+              "url": "/vowel-listening/en-cat.ogg",
+              "hint": "cat",
+              "source": "https://commons.wikimedia.org/wiki/File:En-us-cat.ogg",
+              "credit": "Dvortygirl · CC BY-SA 3.0"
+            },
+            {
+              "url": "/vowel-listening/en-hat.ogg",
+              "hint": "hat",
+              "source": "https://commons.wikimedia.org/wiki/File:En-us-hat.ogg",
+              "credit": "Dvortygirl · CC BY-SA 3.0"
+            }
+          ],
+          "isolated": [
+            {
+              "url": "/vowel-listening/en-00e6-1.wav",
+              "source": "https://www.openslr.org/12/",
+              "credit": "LibriSpeech 2277 · LibriSpeech / CC BY 4.0"
+            }
+          ]
+        },
+        {
+          "symbol": "ɑ",
+          "clips": [
+            {
+              "url": "/vowel-listening/en-contemplated-2277.wav",
+              "hint": "contemplated 的第一个元音",
+              "source": "https://www.openslr.org/12/",
+              "credit": "LibriSpeech 2277 · CC BY 4.0"
+            }
+          ],
+          "isolated": [
+            {
+              "url": "/vowel-listening/en-0251-1.wav",
+              "source": "https://www.openslr.org/12/",
+              "credit": "LibriSpeech 2277 · LibriSpeech / CC BY 4.0"
+            }
+          ]
+        },
+        {
+          "symbol": "ɔ",
+          "clips": [
+            {
+              "url": "/vowel-listening/en-author-bdl.wav",
+              "hint": "author 的第一个元音",
+              "source": "https://www.festvox.org/cmu_arctic/",
+              "credit": "BDL · CMU ARCTIC"
+            },
+            {
+              "url": "/vowel-listening/en-author-slt.wav",
+              "hint": "author 的第一个元音",
+              "source": "https://www.festvox.org/cmu_arctic/",
+              "credit": "SLT · CMU ARCTIC"
+            }
+          ],
+          "isolated": [
+            {
+              "url": "/vowel-listening/en-0254-1.wav",
+              "source": "https://www.festvox.org/cmu_arctic/",
+              "credit": "BDL · CMU ARCTIC"
+            },
+            {
+              "url": "/vowel-listening/en-0254-2.wav",
+              "source": "https://www.festvox.org/cmu_arctic/",
+              "credit": "SLT · CMU ARCTIC"
+            }
+          ]
+        },
+        {
+          "symbol": "ʌ",
+          "clips": [
+            {
+              "url": "/vowel-listening/en-cup.ogg",
+              "hint": "cup",
+              "source": "https://commons.wikimedia.org/wiki/File:En-us-cup.ogg",
+              "credit": "Dvortygirl · CC BY-SA 3.0"
+            }
+          ]
+        },
+        {
+          "symbol": "ə",
+          "clips": [
+            {
+              "url": "/vowel-listening/en-the-danger-bdl.wav",
+              "hint": "the danger 的第一个元音",
+              "source": "https://www.festvox.org/cmu_arctic/",
+              "credit": "BDL · CMU ARCTIC"
+            },
+            {
+              "url": "/vowel-listening/en-the-danger-slt.wav",
+              "hint": "the danger 的第一个元音",
+              "source": "https://www.festvox.org/cmu_arctic/",
+              "credit": "SLT · CMU ARCTIC"
+            }
+          ],
+          "isolated": [
+            {
+              "url": "/vowel-listening/en-0259-1.wav",
+              "source": "https://www.festvox.org/cmu_arctic/",
+              "credit": "BDL · CMU ARCTIC"
+            },
+            {
+              "url": "/vowel-listening/en-0259-2.wav",
+              "source": "https://www.festvox.org/cmu_arctic/",
+              "credit": "BDL · CMU ARCTIC"
+            },
+            {
+              "url": "/vowel-listening/en-0259-3.wav",
+              "source": "https://www.festvox.org/cmu_arctic/",
+              "credit": "SLT · CMU ARCTIC"
+            },
+            {
+              "url": "/vowel-listening/en-0259-4.wav",
+              "source": "https://www.openslr.org/12/",
+              "credit": "LibriSpeech 2277 · LibriSpeech / CC BY 4.0"
+            },
+            {
+              "url": "/vowel-listening/en-0259-5.wav",
+              "source": "https://www.openslr.org/12/",
+              "credit": "LibriSpeech 2277 · LibriSpeech / CC BY 4.0"
+            },
+            {
+              "url": "/vowel-listening/en-0259-6.wav",
+              "source": "https://www.openslr.org/12/",
+              "credit": "LibriSpeech 2277 · LibriSpeech / CC BY 4.0"
+            },
+            {
+              "url": "/vowel-listening/en-0259-7.wav",
+              "source": "https://www.openslr.org/12/",
+              "credit": "LibriSpeech 2277 · LibriSpeech / CC BY 4.0"
+            }
+          ]
+        },
+        {
+          "symbol": "ʊ",
+          "clips": [
+            {
+              "url": "/vowel-listening/en-book.ogg",
+              "hint": "book",
+              "source": "https://commons.wikimedia.org/wiki/File:En-us-book.ogg",
+              "credit": "Dvortygirl · CC BY-SA 3.0"
+            }
+          ]
+        },
+        {
+          "symbol": "eɪ",
+          "clips": [
+            {
+              "url": "/vowel-listening/en-trail-bdl.wav",
+              "hint": "trail",
+              "source": "https://www.festvox.org/cmu_arctic/",
+              "credit": "BDL · CMU ARCTIC"
+            },
+            {
+              "url": "/vowel-listening/en-trail-slt.wav",
+              "hint": "trail",
+              "source": "https://www.festvox.org/cmu_arctic/",
+              "credit": "SLT · CMU ARCTIC"
+            }
+          ],
+          "group": "英语 · 双元音",
+          "label": "[eɪ]"
+        },
+        {
+          "symbol": "oʊ",
+          "clips": [
+            {
+              "url": "/vowel-listening/en-go-speech-1.wav",
+              "hint": "go",
+              "source": "https://www.tensorflow.org/datasets/catalog/speech_commands",
+              "credit": "Speech Commands v0.02 · e49428d9_nohash_3 · CC BY 4.0"
+            },
+            {
+              "url": "/vowel-listening/en-go-speech-2.wav",
+              "hint": "go",
+              "source": "https://www.tensorflow.org/datasets/catalog/speech_commands",
+              "credit": "Speech Commands v0.02 · 0cb74144_nohash_2 · CC BY 4.0"
+            }
+          ],
+          "group": "英语 · 双元音",
+          "label": "[oʊ]"
+        },
+        {
+          "symbol": "aɪ",
+          "clips": [
+            {
+              "url": "/vowel-listening/en-eyes-2277.wav",
+              "hint": "eyes",
+              "source": "https://www.openslr.org/12/",
+              "credit": "LibriSpeech 2277 · CC BY 4.0"
+            }
+          ],
+          "group": "英语 · 双元音",
+          "label": "[aɪ]"
+        },
+        {
+          "symbol": "ɔɪ",
+          "clips": [
+            {
+              "url": "/vowel-listening/en-toy.ogg",
+              "hint": "toy",
+              "source": "https://commons.wikimedia.org/wiki/File:En-us-toy.ogg",
+              "credit": "Dvortygirl · Public domain"
+            }
+          ],
+          "group": "英语 · 双元音",
+          "label": "[ɔɪ]"
+        },
+        {
+          "symbol": "aʊ",
+          "clips": [
+            {
+              "url": "/vowel-listening/en-brow-2277.wav",
+              "hint": "brow",
+              "source": "https://www.openslr.org/12/",
+              "credit": "LibriSpeech 2277 · CC BY 4.0"
+            }
+          ],
+          "group": "英语 · 双元音",
+          "label": "[aʊ]"
+        }
+      ]
+    },
+    {
+      "id": "zh",
+      "label": "普通话",
+      "note": "听完整音节，选出整个韵母。基本单元音在舌位图上，图上的 [ɤ] 对应拼音 e，[y] 对应 ü。其余按拼音分组，声调不计入答案。",
+      "items": [
+        {
+          "symbol": "a",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-a1.mp3",
+              "hint": "啊 ā",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-a1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/media/cmn-ma1.mp3",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ma1.mp3",
+              "credit": "Chen Wang 王琛（录音）；Wang Chen、Hugo Lopez、Nicolas Vion（素材集） · CC BY-SA 3.0",
+              "hint": "妈 mā"
+            }
+          ]
+        },
+        {
+          "symbol": "o",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-o1.mp3",
+              "hint": "喔 ō",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-o1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-o2.mp3",
+              "hint": "哦 ó",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-o2.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ]
+        },
+        {
+          "symbol": "ɤ",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-e1.mp3",
+              "hint": "婀 ē",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-e1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/media/cmn-ge1.mp3",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ge1.mp3",
+              "credit": "Chen Wang 王琛（录音）；Wang Chen、Hugo Lopez、Nicolas Vion（素材集） · CC BY-SA 3.0",
+              "hint": "哥 gē"
+            }
+          ]
+        },
+        {
+          "symbol": "i",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-yi1.mp3",
+              "hint": "一 yī",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yi1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-mi1.mp3",
+              "hint": "咪 mī",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-mi1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-yi.ogg",
+              "credit": "Wei Gao、Vion Nicolas / Shtooka · CC BY 2.0 FR",
+              "source": "https://commons.wikimedia.org/wiki/File:Zh-yī.ogg",
+              "hint": "一 yī"
+            }
+          ]
+        },
+        {
+          "symbol": "u",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-wu1.mp3",
+              "hint": "乌 wū",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-wu1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-zhu1.mp3",
+              "hint": "猪 zhū",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zhu1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-zhu.ogg",
+              "credit": "Wei Gao、Vion Nicolas / Shtooka · CC BY 2.0 FR",
+              "source": "https://commons.wikimedia.org/wiki/File:Zh-zhū.ogg",
+              "hint": "猪 zhū"
+            }
+          ]
+        },
+        {
+          "symbol": "y",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-yu2.mp3",
+              "hint": "鱼 yú",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yu2.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-lv4.mp3",
+              "hint": "绿 lǜ",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-lv4.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-yu.ogg",
+              "credit": "Wei Gao、Vion Nicolas / Shtooka · CC BY 2.0 FR",
+              "source": "https://commons.wikimedia.org/wiki/File:Zh-yú.ogg",
+              "hint": "鱼 yú"
+            }
+          ]
+        },
+        {
+          "symbol": "ai",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-ai4.mp3",
+              "hint": "爱 ài",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ai4.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-lai2.mp3",
+              "hint": "来 lái",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-lai2.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · 不带介音的复韵母",
+          "label": "ai"
+        },
+        {
+          "symbol": "ei",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-ei1.mp3",
+              "hint": "诶 ēi",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ei1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-bei1.mp3",
+              "hint": "杯 bēi",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-bei1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · 不带介音的复韵母",
+          "label": "ei"
+        },
+        {
+          "symbol": "ao",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-ao4.mp3",
+              "hint": "傲 ào",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ao4.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-gao1.mp3",
+              "hint": "高 gāo",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-gao1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · 不带介音的复韵母",
+          "label": "ao"
+        },
+        {
+          "symbol": "ou",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-ou3.mp3",
+              "hint": "偶 ǒu",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ou3.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · 不带介音的复韵母",
+          "label": "ou"
+        },
+        {
+          "symbol": "an",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-an1.mp3",
+              "hint": "安 ān",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-an1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-lan2.mp3",
+              "hint": "蓝 lán",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-lan2.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · 鼻韵母",
+          "label": "an"
+        },
+        {
+          "symbol": "en",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-en1.mp3",
+              "hint": "恩 ēn",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-en1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-men2.mp3",
+              "hint": "门 mén",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-men2.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · 鼻韵母",
+          "label": "en"
+        },
+        {
+          "symbol": "ang",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-ang2.mp3",
+              "hint": "昂 áng",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ang2.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-mang2.mp3",
+              "hint": "忙 máng",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-mang2.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · 鼻韵母",
+          "label": "ang"
+        },
+        {
+          "symbol": "eng",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-eng1.mp3",
+              "hint": "鞥 ēng",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-eng1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-deng1.mp3",
+              "hint": "灯 dēng",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-deng1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · 鼻韵母",
+          "label": "eng"
+        },
+        {
+          "symbol": "ong",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-dong1.mp3",
+              "hint": "东 dōng",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-dong1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · 鼻韵母",
+          "label": "ong"
+        },
+        {
+          "symbol": "ia",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-ya1.mp3",
+              "hint": "鸭 yā",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ya1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-jia1.mp3",
+              "hint": "家 jiā",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jia1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · i 系列",
+          "label": "ia"
+        },
+        {
+          "symbol": "ie",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-ye4.mp3",
+              "hint": "夜 yè",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ye4.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-xie4.mp3",
+              "hint": "歇 xiē",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-xie4.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · i 系列",
+          "label": "ie"
+        },
+        {
+          "symbol": "iao",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-yao1.mp3",
+              "hint": "腰 yāo",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yao1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-jiao1.mp3",
+              "hint": "交 jiāo",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jiao1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · i 系列",
+          "label": "iao"
+        },
+        {
+          "symbol": "iou / iu",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-you2.mp3",
+              "hint": "油 yóu",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-you2.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-liu2.mp3",
+              "hint": "刘 liú",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-liu2.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · i 系列",
+          "label": "iou / iu"
+        },
+        {
+          "symbol": "ian",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-yan1.mp3",
+              "hint": "烟 yān",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yan1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-jian1.mp3",
+              "hint": "尖 jiān",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jian1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · i 系列",
+          "label": "ian"
+        },
+        {
+          "symbol": "in",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-yin1.mp3",
+              "hint": "音 yīn",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yin1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-lin2.mp3",
+              "hint": "林 lín",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-lin2.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · i 系列",
+          "label": "in"
+        },
+        {
+          "symbol": "iang",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-yang2.mp3",
+              "hint": "阳 yáng",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yang2.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-liang2.mp3",
+              "hint": "梁 liáng",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-liang2.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · i 系列",
+          "label": "iang"
+        },
+        {
+          "symbol": "ing",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-ying1.mp3",
+              "hint": "英 yīng",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ying1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-ling2.mp3",
+              "hint": "灵 líng",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ling2.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · i 系列",
+          "label": "ing"
+        },
+        {
+          "symbol": "ua",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-wa1.mp3",
+              "hint": "蛙 wā",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-wa1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-gua1.mp3",
+              "hint": "瓜 guā",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-gua1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · u 系列",
+          "label": "ua"
+        },
+        {
+          "symbol": "uo",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-wo3.mp3",
+              "hint": "我 wǒ",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-wo3.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-duo1.mp3",
+              "hint": "多 duō",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-duo1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · u 系列",
+          "label": "uo"
+        },
+        {
+          "symbol": "uai",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-wai1.mp3",
+              "hint": "歪 wāi",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-wai1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-kuai4.mp3",
+              "hint": "快 kuài",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-kuai4.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · u 系列",
+          "label": "uai"
+        },
+        {
+          "symbol": "uei / ui",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-wei1.mp3",
+              "hint": "微 wēi",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-wei1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-gui1.mp3",
+              "hint": "归 guī",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-gui1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · u 系列",
+          "label": "uei / ui"
+        },
+        {
+          "symbol": "uan",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-wan1.mp3",
+              "hint": "弯 wān",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-wan1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-guan1.mp3",
+              "hint": "关 guān",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-guan1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · u 系列",
+          "label": "uan"
+        },
+        {
+          "symbol": "uen / un",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-wen1.mp3",
+              "hint": "温 wēn",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-wen1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-gun3.mp3",
+              "hint": "滚 gǔn",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-gun3.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · u 系列",
+          "label": "uen / un"
+        },
+        {
+          "symbol": "uang",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-wang2.mp3",
+              "hint": "王 wáng",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-wang2.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-guang1.mp3",
+              "hint": "光 guāng",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-guang1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · u 系列",
+          "label": "uang"
+        },
+        {
+          "symbol": "ueng",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-weng1.mp3",
+              "hint": "翁 wēng",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-weng1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · u 系列",
+          "label": "ueng"
+        },
+        {
+          "symbol": "üe",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-yue4.mp3",
+              "hint": "月 yuè",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yue4.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-xue2.mp3",
+              "hint": "学 xué",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-xue2.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · ü 系列",
+          "label": "üe"
+        },
+        {
+          "symbol": "üan",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-yuan2.mp3",
+              "hint": "圆 yuán",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yuan2.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-juan1.mp3",
+              "hint": "捐 juān",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-juan1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · ü 系列",
+          "label": "üan"
+        },
+        {
+          "symbol": "ün",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-yun2.mp3",
+              "hint": "云 yún",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yun2.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-jun1.mp3",
+              "hint": "军 jūn",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jun1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · ü 系列",
+          "label": "ün"
+        },
+        {
+          "symbol": "iong",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-yong3.mp3",
+              "hint": "永 yǒng",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yong3.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-jiong3.mp3",
+              "hint": "炯 jiǒng",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jiong3.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · ü 系列",
+          "label": "iong"
+        },
+        {
+          "symbol": "er",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-er2.mp3",
+              "hint": "儿 ér",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-er2.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-er4.mp3",
+              "hint": "二 èr",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-er4.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · 特殊韵母",
+          "label": "er"
+        },
+        {
+          "symbol": "-i（z/c/s）",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-zi1.mp3",
+              "hint": "资 zī",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zi1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-ci1.mp3",
+              "hint": "疵 cī",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ci1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-si1.mp3",
+              "hint": "丝 sī",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-si1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · 特殊韵母",
+          "label": "-i（z/c/s）"
+        },
+        {
+          "symbol": "-i（zh/ch/sh）",
+          "clips": [
+            {
+              "url": "/vowel-listening/zh-zhi1.mp3",
+              "hint": "知 zhī",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zhi1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-chi1.mp3",
+              "hint": "吃 chī",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-chi1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            },
+            {
+              "url": "/vowel-listening/zh-shi1.mp3",
+              "hint": "师 shī",
+              "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shi1.mp3",
+              "credit": "王琛 · audio-cmn · CC BY-SA"
+            }
+          ],
+          "group": "普通话 · 特殊韵母",
+          "label": "-i（zh/ch/sh）"
+        }
+      ]
+    }
+  ]
+}

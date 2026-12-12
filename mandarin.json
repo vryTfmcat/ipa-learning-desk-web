@@ -1,0 +1,600 @@
+{
+  "version": 1,
+  "language": "普通话",
+  "description": "AI 整理的入门学习摘要，未作专家审订；采用明确标示的宽式目标，不主张唯一细式记法。",
+  "sources": [
+    {
+      "id": "lee-zee-2003",
+      "title": "Lee & Zee (2003)：Standard Chinese (Beijing)，IPA 描述与音频说明",
+      "url": "https://www.cambridge.org/core/journals/journal-of-the-international-phonetic-association/article/standard-chinese-beijing/050A393AF2D3C325E3C6796FE8CA99A3"
+    },
+    {
+      "id": "edb",
+      "title": "香港教育局：普通话教学资源与朗读示范",
+      "url": "https://www.edb.gov.hk/tc/curriculum-development/kla/chi-edu/resources/pth-pri/pri-reference-materials.html"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "zh-i",
+      "group": "元音入门",
+      "phone": "i",
+      "ipa": "i",
+      "pinyin": "yī",
+      "text": "衣",
+      "search": "yi i",
+      "tip": "舌位高、靠前，双唇不收圆。这里学习“衣”的元音；“资、知”的拼音 i 不能直接当作 [i]。",
+      "checks": [
+        "镜子中观察双唇是否保持不圆唇。",
+        "保持较稳定元音，不在末尾加另一个元音。"
+      ],
+      "contrast": "与“鱼”的 [y] 对比，先只改变唇形。",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "衣",
+      "personal_pinyin": "i"
+    },
+    {
+      "id": "zh-yu",
+      "group": "元音入门",
+      "phone": "y",
+      "ipa": "y",
+      "pinyin": "yú",
+      "text": "鱼",
+      "search": "yu ü",
+      "tip": "舌位高、靠前，双唇收圆。拼音 ü 对应这里的 [y]；yu、ju、qu、xu 的拼写省略规则不能解释为 [u]。",
+      "checks": [
+        "观察双唇是否收圆。",
+        "尝试从 [i] 收圆双唇，同时尽量保持舌位。"
+      ],
+      "contrast": "衣 [i] ↔ 鱼 [y]；再对比乌 [u] 的前后区别。",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "鱼"
+    },
+    {
+      "id": "zh-u",
+      "group": "元音入门",
+      "phone": "u",
+      "ipa": "u",
+      "pinyin": "wū",
+      "text": "乌",
+      "search": "wu u",
+      "tip": "舌位高、靠后，双唇收圆。wū 是完整拼写，本卡关注其中的元音。",
+      "checks": [
+        "观察双唇收圆。",
+        "与 [y] 对照，留意元音音质而不是音高。"
+      ],
+      "contrast": "鱼 [y] ↔ 乌 [u]。",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "乌",
+      "personal_pinyin": "u"
+    },
+    {
+      "id": "zh-a",
+      "group": "元音入门",
+      "phone": "a",
+      "ipa": "a",
+      "pinyin": "ā",
+      "text": "阿",
+      "search": "a",
+      "tip": "本卡用 [a] 作入门目标。拼音 a 在不同韵母、语境里的具体音值会变化，不把所有 a 都固定为同一音值。",
+      "checks": [
+        "口腔开度较大。",
+        "单独练稳定元音，不先模仿示范者的音高或响度。"
+      ],
+      "contrast": "与“衣”的 [i] 对比开口程度。",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "阿",
+      "personal_pinyin": "a"
+    },
+    {
+      "id": "zh-e",
+      "group": "元音入门",
+      "phone": "ipa-0264",
+      "ipa": "ɤ",
+      "pinyin": "é",
+      "text": "鹅",
+      "search": "e ejiao",
+      "tip": "以常见宽式 [ɤ] 作学习目标，唇形不圆；实际音值和教材记法可能不同。关注“鹅”的元音，不将声调当成元音本身。",
+      "checks": [
+        "双唇保持不收圆。",
+        "对比 o 的圆唇，避免仅凭拼音字母猜读音。"
+      ],
+      "contrast": "[ɤ] ↔ [o]，留意唇形与音质。",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "鹅"
+    },
+    {
+      "id": "zh-o",
+      "group": "元音入门",
+      "phone": "ipa-006f",
+      "ipa": "o",
+      "pinyin": "wō",
+      "text": "窝",
+      "search": "o",
+      "tip": "借“窝”的韵母认识 o 类元音。完整音节含起始过渡，不能把 [o] 当作整个字的精确转写；单独的 [o] 可听下方通用 IPA 参考。",
+      "checks": [
+        "观察双唇收圆。",
+        "与 [ɤ] 对照，关注是否出现多余的元音滑动。"
+      ],
+      "contrast": "[o] ↔ [ɤ]。",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "窝"
+    },
+    {
+      "id": "zh-b",
+      "group": "声母",
+      "phone": "p",
+      "ipa": "p",
+      "pinyin": "bā",
+      "text": "八",
+      "search": "b",
+      "tip": "双唇闭合后释放，不送气。",
+      "checks": [
+        "先在完整例字中找到声母，再尝试单独发目标音。",
+        "对比送气与不送气：可用手背感觉气流；不要把拼音 b、d、g 当作 IPA 浊音 [b d ɡ]。"
+      ],
+      "contrast": "pā 趴 [pʰ]",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "八",
+      "personal_pinyin": "b"
+    },
+    {
+      "id": "zh-p",
+      "group": "声母",
+      "phone": "ipa-0070-02b0",
+      "ipa": "pʰ",
+      "pinyin": "pā",
+      "text": "趴",
+      "search": "p",
+      "tip": "双唇闭合后释放，明显送气。",
+      "checks": [
+        "先在完整例字中找到声母，再尝试单独发目标音。",
+        "对比送气与不送气：可用手背感觉气流；不要把拼音 b、d、g 当作 IPA 浊音 [b d ɡ]。"
+      ],
+      "contrast": "bā 八 [p]",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "趴",
+      "personal_pinyin": "p"
+    },
+    {
+      "id": "zh-m",
+      "group": "声母",
+      "phone": "ipa-006d",
+      "ipa": "m",
+      "pinyin": "mā",
+      "text": "妈",
+      "search": "m",
+      "tip": "双唇闭合，鼻腔通气。",
+      "checks": [
+        "先在完整例字中找到声母，再尝试单独发目标音。",
+        "若无法判断 bā 八：口腔释放与鼻音的区别 的区别，记录为“不确定”，不要给自己打准确率。"
+      ],
+      "contrast": "bā 八：口腔释放与鼻音的区别",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "妈",
+      "personal_pinyin": "m"
+    },
+    {
+      "id": "zh-f",
+      "group": "声母",
+      "phone": "ipa-0066",
+      "ipa": "f",
+      "pinyin": "fā",
+      "text": "发",
+      "search": "f",
+      "tip": "上齿靠近下唇，持续摩擦气流。",
+      "checks": [
+        "先在完整例字中找到声母，再尝试单独发目标音。",
+        "若无法判断 mā 妈：接触部位和气流不同 的区别，记录为“不确定”，不要给自己打准确率。"
+      ],
+      "contrast": "mā 妈：接触部位和气流不同",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "发",
+      "personal_pinyin": "f"
+    },
+    {
+      "id": "zh-d",
+      "group": "声母",
+      "phone": "ipa-0074",
+      "ipa": "t",
+      "pinyin": "dā",
+      "text": "搭",
+      "search": "d",
+      "tip": "舌尖形成阻塞后释放，不送气。",
+      "checks": [
+        "先在完整例字中找到声母，再尝试单独发目标音。",
+        "对比送气与不送气：可用手背感觉气流；不要把拼音 b、d、g 当作 IPA 浊音 [b d ɡ]。"
+      ],
+      "contrast": "tā 他 [tʰ]",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "搭",
+      "personal_pinyin": "d"
+    },
+    {
+      "id": "zh-t",
+      "group": "声母",
+      "phone": "ipa-0074-02b0",
+      "ipa": "tʰ",
+      "pinyin": "tā",
+      "text": "他",
+      "search": "t",
+      "tip": "舌尖形成阻塞后释放，送气。",
+      "checks": [
+        "先在完整例字中找到声母，再尝试单独发目标音。",
+        "对比送气与不送气：可用手背感觉气流；不要把拼音 b、d、g 当作 IPA 浊音 [b d ɡ]。"
+      ],
+      "contrast": "dā 搭 [t]",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "他",
+      "personal_pinyin": "t"
+    },
+    {
+      "id": "zh-n",
+      "group": "声母",
+      "phone": "ipa-006e",
+      "ipa": "n",
+      "pinyin": "ná",
+      "text": "拿",
+      "search": "n",
+      "tip": "舌尖接触形成口腔阻塞，鼻腔通气。",
+      "checks": [
+        "先在完整例字中找到声母，再尝试单独发目标音。",
+        "若无法判断 lá 拉 [l] 的区别，记录为“不确定”，不要给自己打准确率。"
+      ],
+      "contrast": "lá 拉 [l]",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "拿"
+    },
+    {
+      "id": "zh-l",
+      "group": "声母",
+      "phone": "ipa-006c",
+      "ipa": "l",
+      "pinyin": "lā",
+      "text": "拉",
+      "search": "l",
+      "tip": "舌尖接触，气流从舌侧通过。",
+      "checks": [
+        "先在完整例字中找到声母，再尝试单独发目标音。",
+        "若无法判断 ná 拿 [n] 的区别，记录为“不确定”，不要给自己打准确率。"
+      ],
+      "contrast": "ná 拿 [n]",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "拉",
+      "personal_pinyin": "l"
+    },
+    {
+      "id": "zh-g",
+      "group": "声母",
+      "phone": "ipa-006b",
+      "ipa": "k",
+      "pinyin": "gē",
+      "text": "哥",
+      "search": "g",
+      "tip": "舌后部形成阻塞后释放，不送气。",
+      "checks": [
+        "先在完整例字中找到声母，再尝试单独发目标音。",
+        "对比送气与不送气：可用手背感觉气流；不要把拼音 b、d、g 当作 IPA 浊音 [b d ɡ]。"
+      ],
+      "contrast": "kē 科 [kʰ]",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "哥",
+      "personal_pinyin": "g"
+    },
+    {
+      "id": "zh-k",
+      "group": "声母",
+      "phone": "ipa-006b-02b0",
+      "ipa": "kʰ",
+      "pinyin": "kē",
+      "text": "科",
+      "search": "k",
+      "tip": "舌后部形成阻塞后释放，送气。",
+      "checks": [
+        "先在完整例字中找到声母，再尝试单独发目标音。",
+        "对比送气与不送气：可用手背感觉气流；不要把拼音 b、d、g 当作 IPA 浊音 [b d ɡ]。"
+      ],
+      "contrast": "gē 哥 [k]",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "科",
+      "personal_pinyin": "k"
+    },
+    {
+      "id": "zh-h",
+      "group": "声母",
+      "phone": "ipa-0078",
+      "ipa": "x",
+      "pinyin": "hē",
+      "text": "喝",
+      "search": "h",
+      "tip": "舌后部形成窄缝，产生摩擦气流。",
+      "checks": [
+        "先在完整例字中找到声母，再尝试单独发目标音。",
+        "若无法判断 gē 哥：持续摩擦与阻塞释放不同 的区别，记录为“不确定”，不要给自己打准确率。"
+      ],
+      "contrast": "gē 哥：持续摩擦与阻塞释放不同",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "喝"
+    },
+    {
+      "id": "zh-j",
+      "group": "声母",
+      "phone": "ipa-0074-0361-0255",
+      "ipa": "t͡ɕ",
+      "pinyin": "jiā",
+      "text": "家",
+      "search": "j",
+      "tip": "舌面前部形成阻塞，再释放为摩擦，不送气。",
+      "checks": [
+        "先在完整例字中找到声母，再尝试单独发目标音。",
+        "对比送气与不送气：可用手背感觉气流；不要把拼音 b、d、g 当作 IPA 浊音 [b d ɡ]。"
+      ],
+      "contrast": "qiā 掐 [t͡ɕʰ]",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "家",
+      "personal_pinyin": "j"
+    },
+    {
+      "id": "zh-q",
+      "group": "声母",
+      "phone": "ipa-0074-0361-0255-02b0",
+      "ipa": "t͡ɕʰ",
+      "pinyin": "qiā",
+      "text": "掐",
+      "search": "q",
+      "tip": "舌面前部形成阻塞并释放为摩擦，送气。",
+      "checks": [
+        "先在完整例字中找到声母，再尝试单独发目标音。",
+        "对比送气与不送气：可用手背感觉气流；不要把拼音 b、d、g 当作 IPA 浊音 [b d ɡ]。"
+      ],
+      "contrast": "jiā 家 [t͡ɕ]",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "掐"
+    },
+    {
+      "id": "zh-x",
+      "group": "声母",
+      "phone": "ipa-0255",
+      "ipa": "ɕ",
+      "pinyin": "xiā",
+      "text": "虾",
+      "search": "x",
+      "tip": "舌面前部形成窄缝，持续摩擦。",
+      "checks": [
+        "先在完整例字中找到声母，再尝试单独发目标音。",
+        "若无法判断 jiā 家：是否有起始阻塞 的区别，记录为“不确定”，不要给自己打准确率。"
+      ],
+      "contrast": "jiā 家：是否有起始阻塞",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "虾",
+      "personal_pinyin": "x"
+    },
+    {
+      "id": "zh-zh",
+      "group": "声母",
+      "phone": "ipa-0288-0361-0282",
+      "ipa": "ʈ͡ʂ",
+      "pinyin": "zhā",
+      "text": "渣",
+      "search": "zh",
+      "tip": "舌尖后部位的塞擦音，不送气；[ʈ͡ʂ] 是本课采用的宽式目标。",
+      "checks": [
+        "先在完整例字中找到声母，再尝试单独发目标音。",
+        "对比送气与不送气：可用手背感觉气流；不要把拼音 b、d、g 当作 IPA 浊音 [b d ɡ]。"
+      ],
+      "contrast": "chā 插；与 zā 匝比较舌尖位置",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "渣",
+      "personal_pinyin": "zh"
+    },
+    {
+      "id": "zh-ch",
+      "group": "声母",
+      "phone": "ipa-0288-0361-0282-02b0",
+      "ipa": "ʈ͡ʂʰ",
+      "pinyin": "chā",
+      "text": "插",
+      "search": "ch",
+      "tip": "舌尖后部位的塞擦音，送气。",
+      "checks": [
+        "先在完整例字中找到声母，再尝试单独发目标音。",
+        "对比送气与不送气：可用手背感觉气流；不要把拼音 b、d、g 当作 IPA 浊音 [b d ɡ]。"
+      ],
+      "contrast": "zhā 扎：送气区别",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "插",
+      "personal_pinyin": "ch"
+    },
+    {
+      "id": "zh-sh",
+      "group": "声母",
+      "phone": "ipa-0282",
+      "ipa": "ʂ",
+      "pinyin": "shā",
+      "text": "沙",
+      "search": "sh",
+      "tip": "舌尖后部位形成窄缝，持续摩擦。",
+      "checks": [
+        "先在完整例字中找到声母，再尝试单独发目标音。",
+        "若无法判断 sā 撒：舌尖前后区别 的区别，记录为“不确定”，不要给自己打准确率。"
+      ],
+      "contrast": "sā 撒：舌尖前后区别",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "沙",
+      "personal_pinyin": "sh"
+    },
+    {
+      "id": "zh-r",
+      "group": "声母",
+      "phone": "ipa-027b",
+      "ipa": "ɻ",
+      "pinyin": "rén",
+      "text": "人",
+      "search": "r",
+      "tip": "本课用浊近音 [ɻ] 作参照；普通话 r 也可出现较强摩擦并以 [ʐ] 等标记，不据符号差异直接判错。",
+      "checks": [
+        "先在完整例字中找到声母，再尝试单独发目标音。",
+        "若无法判断 shā 沙：声带振动与摩擦程度 的区别，记录为“不确定”，不要给自己打准确率。"
+      ],
+      "contrast": "shā 沙：声带振动与摩擦程度",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "人"
+    },
+    {
+      "id": "zh-z",
+      "group": "声母",
+      "phone": "ipa-0074-0361-0073",
+      "ipa": "t͡s",
+      "pinyin": "zā",
+      "text": "匝",
+      "search": "z",
+      "tip": "舌尖前部位的塞擦音，不送气。",
+      "checks": [
+        "先在完整例字中找到声母，再尝试单独发目标音。",
+        "对比送气与不送气：可用手背感觉气流；不要把拼音 b、d、g 当作 IPA 浊音 [b d ɡ]。"
+      ],
+      "contrast": "cā 擦：送气区别",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "匝"
+    },
+    {
+      "id": "zh-c",
+      "group": "声母",
+      "phone": "ipa-0074-0361-0073-02b0",
+      "ipa": "t͡sʰ",
+      "pinyin": "cā",
+      "text": "擦",
+      "search": "c",
+      "tip": "舌尖前部位的塞擦音，送气。",
+      "checks": [
+        "先在完整例字中找到声母，再尝试单独发目标音。",
+        "对比送气与不送气：可用手背感觉气流；不要把拼音 b、d、g 当作 IPA 浊音 [b d ɡ]。"
+      ],
+      "contrast": "zā 匝：送气区别",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "擦",
+      "personal_pinyin": "c"
+    },
+    {
+      "id": "zh-s",
+      "group": "声母",
+      "phone": "s",
+      "ipa": "s",
+      "pinyin": "sā",
+      "text": "仨",
+      "search": "s",
+      "tip": "舌尖前部位形成窄缝，持续摩擦。",
+      "checks": [
+        "先在完整例字中找到声母，再尝试单独发目标音。",
+        "若无法判断 shā 沙：舌尖前后区别 的区别，记录为“不确定”，不要给自己打准确率。"
+      ],
+      "contrast": "shā 沙：舌尖前后区别",
+      "source": "lee-zee-2003",
+      "scope": "目标音宽式学习标注；不是完整例字转写，也不含声调。",
+      "tts_text": "仨",
+      "personal_pinyin": "s"
+    },
+    {
+      "id": "zh-tone1",
+      "group": "声调",
+      "phone": "a",
+      "ipa": "ma˥",
+      "pinyin": "mā",
+      "text": "妈",
+      "search": "ma shengdiao 1",
+      "tip": "阴平：练相对高平的调型。",
+      "checks": [
+        "比较相对调型，不要求复制某人的绝对音高。",
+        "这页没有自动基频测量；听辨不确定时在备注中说明。"
+      ],
+      "contrast": "妈 mā → 麻 má → 马 mǎ → 骂 mà；单字声调不直接代替连读规则。",
+      "source": "lee-zee-2003",
+      "scope": "完整音节的示意性调型；不是对本机合成音的实测转写。",
+      "reference": false,
+      "tts_text": "妈"
+    },
+    {
+      "id": "zh-tone2",
+      "group": "声调",
+      "phone": "a",
+      "ipa": "ma˧˥",
+      "pinyin": "má",
+      "text": "麻",
+      "search": "ma shengdiao 2",
+      "tip": "阳平：练上升调型。",
+      "checks": [
+        "比较相对调型，不要求复制某人的绝对音高。",
+        "这页没有自动基频测量；听辨不确定时在备注中说明。"
+      ],
+      "contrast": "妈 mā → 麻 má → 马 mǎ → 骂 mà；单字声调不直接代替连读规则。",
+      "source": "lee-zee-2003",
+      "scope": "完整音节的示意性调型；不是对本机合成音的实测转写。",
+      "reference": false,
+      "tts_text": "麻"
+    },
+    {
+      "id": "zh-tone3",
+      "group": "声调",
+      "phone": "a",
+      "ipa": "ma˨˩˦",
+      "pinyin": "mǎ",
+      "text": "马",
+      "search": "ma shengdiao 3",
+      "tip": "上声：这里示意单独念、较完整的调型；连读中经常有不同实现，不能要求每次都先降后升。",
+      "checks": [
+        "比较相对调型，不要求复制某人的绝对音高。",
+        "这页没有自动基频测量；听辨不确定时在备注中说明。"
+      ],
+      "contrast": "妈 mā → 麻 má → 马 mǎ → 骂 mà；单字声调不直接代替连读规则。",
+      "source": "lee-zee-2003",
+      "scope": "完整音节的示意性调型；不是对本机合成音的实测转写。",
+      "reference": false,
+      "tts_text": "马"
+    },
+    {
+      "id": "zh-tone4",
+      "group": "声调",
+      "phone": "a",
+      "ipa": "ma˥˩",
+      "pinyin": "mà",
+      "text": "骂",
+      "search": "ma shengdiao 4",
+      "tip": "去声：练较明显的下降调型。",
+      "checks": [
+        "比较相对调型，不要求复制某人的绝对音高。",
+        "这页没有自动基频测量；听辨不确定时在备注中说明。"
+      ],
+      "contrast": "妈 mā → 麻 má → 马 mǎ → 骂 mà；单字声调不直接代替连读规则。",
+      "source": "lee-zee-2003",
+      "scope": "完整音节的示意性调型；不是对本机合成音的实测转写。",
+      "reference": false,
+      "tts_text": "骂"
+    }
+  ]
+}

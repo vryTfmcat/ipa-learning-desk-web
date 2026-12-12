@@ -1,0 +1,3815 @@
+{
+  "version": 1,
+  "phones": [
+    {
+      "id": "i",
+      "ipa": "i",
+      "name": "高前不圆唇元音",
+      "kind": "元音",
+      "features": [
+        "高",
+        "前",
+        "不圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：高、前、不圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "IY",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "y",
+      "ipa": "y",
+      "name": "高前圆唇元音",
+      "kind": "元音",
+      "features": [
+        "高",
+        "前",
+        "圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：高、前、圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0268",
+      "ipa": "ɨ",
+      "name": "高央不圆唇元音",
+      "kind": "元音",
+      "features": [
+        "高",
+        "央",
+        "不圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：高、央、不圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0289",
+      "ipa": "ʉ",
+      "name": "高央圆唇元音",
+      "kind": "元音",
+      "features": [
+        "高",
+        "央",
+        "圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：高、央、圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-026f",
+      "ipa": "ɯ",
+      "name": "高后不圆唇元音",
+      "kind": "元音",
+      "features": [
+        "高",
+        "后",
+        "不圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：高、后、不圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "u",
+      "ipa": "u",
+      "name": "高后圆唇元音",
+      "kind": "元音",
+      "features": [
+        "高",
+        "后",
+        "圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：高、后、圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "UW",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-026a",
+      "ipa": "ɪ",
+      "name": "次高近前不圆唇元音",
+      "kind": "元音",
+      "features": [
+        "次高",
+        "近前",
+        "不圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：次高、近前、不圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "IH",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-028f",
+      "ipa": "ʏ",
+      "name": "次高近前圆唇元音",
+      "kind": "元音",
+      "features": [
+        "次高",
+        "近前",
+        "圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：次高、近前、圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-028a",
+      "ipa": "ʊ",
+      "name": "次高近后圆唇元音",
+      "kind": "元音",
+      "features": [
+        "次高",
+        "近后",
+        "圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：次高、近后、圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "UH",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0065",
+      "ipa": "e",
+      "name": "半高前不圆唇元音",
+      "kind": "元音",
+      "features": [
+        "半高",
+        "前",
+        "不圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：半高、前、不圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-00f8",
+      "ipa": "ø",
+      "name": "半高前圆唇元音",
+      "kind": "元音",
+      "features": [
+        "半高",
+        "前",
+        "圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：半高、前、圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0258",
+      "ipa": "ɘ",
+      "name": "半高央不圆唇元音",
+      "kind": "元音",
+      "features": [
+        "半高",
+        "央",
+        "不圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：半高、央、不圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0275",
+      "ipa": "ɵ",
+      "name": "半高央圆唇元音",
+      "kind": "元音",
+      "features": [
+        "半高",
+        "央",
+        "圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：半高、央、圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0264",
+      "ipa": "ɤ",
+      "name": "半高后不圆唇元音",
+      "kind": "元音",
+      "features": [
+        "半高",
+        "后",
+        "不圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：半高、后、不圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-006f",
+      "ipa": "o",
+      "name": "半高后圆唇元音",
+      "kind": "元音",
+      "features": [
+        "半高",
+        "后",
+        "圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：半高、后、圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0259",
+      "ipa": "ə",
+      "name": "中央不圆唇元音",
+      "kind": "元音",
+      "features": [
+        "中",
+        "央",
+        "不圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：中、央、不圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "AX",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-025b",
+      "ipa": "ɛ",
+      "name": "半低前不圆唇元音",
+      "kind": "元音",
+      "features": [
+        "半低",
+        "前",
+        "不圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：半低、前、不圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "EH",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0153",
+      "ipa": "œ",
+      "name": "半低前圆唇元音",
+      "kind": "元音",
+      "features": [
+        "半低",
+        "前",
+        "圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：半低、前、圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-025c",
+      "ipa": "ɜ",
+      "name": "半低央不圆唇元音",
+      "kind": "元音",
+      "features": [
+        "半低",
+        "央",
+        "不圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：半低、央、不圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-025e",
+      "ipa": "ɞ",
+      "name": "半低央圆唇元音",
+      "kind": "元音",
+      "features": [
+        "半低",
+        "央",
+        "圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：半低、央、圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-028c",
+      "ipa": "ʌ",
+      "name": "半低后不圆唇元音",
+      "kind": "元音",
+      "features": [
+        "半低",
+        "后",
+        "不圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：半低、后、不圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "AH",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0254",
+      "ipa": "ɔ",
+      "name": "半低后圆唇元音",
+      "kind": "元音",
+      "features": [
+        "半低",
+        "后",
+        "圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：半低、后、圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "AO",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-00e6",
+      "ipa": "æ",
+      "name": "次低前不圆唇元音",
+      "kind": "元音",
+      "features": [
+        "次低",
+        "前",
+        "不圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：次低、前、不圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "AE",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0250",
+      "ipa": "ɐ",
+      "name": "次低央不圆唇元音",
+      "kind": "元音",
+      "features": [
+        "次低",
+        "央",
+        "不圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：次低、央、不圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "a",
+      "ipa": "a",
+      "name": "低前不圆唇元音",
+      "kind": "元音",
+      "features": [
+        "低",
+        "前",
+        "不圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：低、前、不圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0276",
+      "ipa": "ɶ",
+      "name": "低前圆唇元音",
+      "kind": "元音",
+      "features": [
+        "低",
+        "前",
+        "圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：低、前、圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0251",
+      "ipa": "ɑ",
+      "name": "低后不圆唇元音",
+      "kind": "元音",
+      "features": [
+        "低",
+        "后",
+        "不圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：低、后、不圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "AA",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0252",
+      "ipa": "ɒ",
+      "name": "低后圆唇元音",
+      "kind": "元音",
+      "features": [
+        "低",
+        "后",
+        "圆唇"
+      ],
+      "tip": "以舌位的高低、前后和唇形定位：低、后、圆唇。先听原速，再模仿；语言中的实际实现可能偏移。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "p",
+      "ipa": "p",
+      "name": "清双唇塞音",
+      "kind": "辅音",
+      "features": [
+        "清音",
+        "双唇",
+        "塞音"
+      ],
+      "tip": "在双唇之间先形成闭塞，再释放气流。通常不伴随声带振动。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "P",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "b",
+      "ipa": "b",
+      "name": "浊双唇塞音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "双唇",
+        "塞音"
+      ],
+      "tip": "在双唇之间先形成闭塞，再释放气流。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "B",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0074",
+      "ipa": "t",
+      "name": "清齿龈塞音",
+      "kind": "辅音",
+      "features": [
+        "清音",
+        "齿龈",
+        "塞音"
+      ],
+      "tip": "在舌与齿龈附近先形成闭塞，再释放气流。通常不伴随声带振动。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "T",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0064",
+      "ipa": "d",
+      "name": "浊齿龈塞音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "齿龈",
+        "塞音"
+      ],
+      "tip": "在舌与齿龈附近先形成闭塞，再释放气流。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "D",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0288",
+      "ipa": "ʈ",
+      "name": "清卷舌塞音",
+      "kind": "辅音",
+      "features": [
+        "清音",
+        "卷舌",
+        "塞音"
+      ],
+      "tip": "在舌尖卷起或后缩的区域先形成闭塞，再释放气流。通常不伴随声带振动。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0256",
+      "ipa": "ɖ",
+      "name": "浊卷舌塞音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "卷舌",
+        "塞音"
+      ],
+      "tip": "在舌尖卷起或后缩的区域先形成闭塞，再释放气流。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0063",
+      "ipa": "c",
+      "name": "清硬腭塞音",
+      "kind": "辅音",
+      "features": [
+        "清音",
+        "硬腭",
+        "塞音"
+      ],
+      "tip": "在舌身与硬腭之间先形成闭塞，再释放气流。通常不伴随声带振动。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-025f",
+      "ipa": "ɟ",
+      "name": "浊硬腭塞音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "硬腭",
+        "塞音"
+      ],
+      "tip": "在舌身与硬腭之间先形成闭塞，再释放气流。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-006b",
+      "ipa": "k",
+      "name": "清软腭塞音",
+      "kind": "辅音",
+      "features": [
+        "清音",
+        "软腭",
+        "塞音"
+      ],
+      "tip": "在舌后部与软腭之间先形成闭塞，再释放气流。通常不伴随声带振动。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "K",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0261",
+      "ipa": "ɡ",
+      "name": "浊软腭塞音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "软腭",
+        "塞音"
+      ],
+      "tip": "在舌后部与软腭之间先形成闭塞，再释放气流。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "G",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0071",
+      "ipa": "q",
+      "name": "清小舌塞音",
+      "kind": "辅音",
+      "features": [
+        "清音",
+        "小舌",
+        "塞音"
+      ],
+      "tip": "在舌后部与小舌附近先形成闭塞，再释放气流。通常不伴随声带振动。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0262",
+      "ipa": "ɢ",
+      "name": "浊小舌塞音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "小舌",
+        "塞音"
+      ],
+      "tip": "在舌后部与小舌附近先形成闭塞，再释放气流。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0294",
+      "ipa": "ʔ",
+      "name": "清声门塞音",
+      "kind": "辅音",
+      "features": [
+        "清音",
+        "声门",
+        "塞音"
+      ],
+      "tip": "在声门处先形成闭塞，再释放气流。通常不伴随声带振动。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-006d",
+      "ipa": "m",
+      "name": "浊双唇鼻音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "双唇",
+        "鼻音"
+      ],
+      "tip": "在双唇之间口腔形成阻塞，让气流主要从鼻腔通过。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "M",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0271",
+      "ipa": "ɱ",
+      "name": "浊唇齿鼻音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "唇齿",
+        "鼻音"
+      ],
+      "tip": "在下唇与上齿之间口腔形成阻塞，让气流主要从鼻腔通过。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-006e",
+      "ipa": "n",
+      "name": "浊齿龈鼻音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "齿龈",
+        "鼻音"
+      ],
+      "tip": "在舌与齿龈附近口腔形成阻塞，让气流主要从鼻腔通过。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "N",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0273",
+      "ipa": "ɳ",
+      "name": "浊卷舌鼻音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "卷舌",
+        "鼻音"
+      ],
+      "tip": "在舌尖卷起或后缩的区域口腔形成阻塞，让气流主要从鼻腔通过。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0272",
+      "ipa": "ɲ",
+      "name": "浊硬腭鼻音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "硬腭",
+        "鼻音"
+      ],
+      "tip": "在舌身与硬腭之间口腔形成阻塞，让气流主要从鼻腔通过。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-014b",
+      "ipa": "ŋ",
+      "name": "浊软腭鼻音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "软腭",
+        "鼻音"
+      ],
+      "tip": "在舌后部与软腭之间口腔形成阻塞，让气流主要从鼻腔通过。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "NG",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0274",
+      "ipa": "ɴ",
+      "name": "浊小舌鼻音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "小舌",
+        "鼻音"
+      ],
+      "tip": "在舌后部与小舌附近口腔形成阻塞，让气流主要从鼻腔通过。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0299",
+      "ipa": "ʙ",
+      "name": "浊双唇颤音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "双唇",
+        "颤音"
+      ],
+      "tip": "在双唇之间让发音器官在气流作用下反复振动。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0072",
+      "ipa": "r",
+      "name": "浊齿龈颤音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "齿龈",
+        "颤音"
+      ],
+      "tip": "在舌与齿龈附近让发音器官在气流作用下反复振动。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0280",
+      "ipa": "ʀ",
+      "name": "浊小舌颤音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "小舌",
+        "颤音"
+      ],
+      "tip": "在舌后部与小舌附近让发音器官在气流作用下反复振动。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-2c71",
+      "ipa": "ⱱ",
+      "name": "浊唇齿闪音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "唇齿",
+        "闪音"
+      ],
+      "tip": "在下唇与上齿之间发音器官短暂接触一次。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-027e",
+      "ipa": "ɾ",
+      "name": "浊齿龈闪音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "齿龈",
+        "闪音"
+      ],
+      "tip": "在舌与齿龈附近发音器官短暂接触一次。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-027d",
+      "ipa": "ɽ",
+      "name": "浊卷舌闪音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "卷舌",
+        "闪音"
+      ],
+      "tip": "在舌尖卷起或后缩的区域发音器官短暂接触一次。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0278",
+      "ipa": "ɸ",
+      "name": "清双唇擦音",
+      "kind": "辅音",
+      "features": [
+        "清音",
+        "双唇",
+        "擦音"
+      ],
+      "tip": "在双唇之间形成狭窄通道，让气流产生摩擦。通常不伴随声带振动。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-03b2",
+      "ipa": "β",
+      "name": "浊双唇擦音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "双唇",
+        "擦音"
+      ],
+      "tip": "在双唇之间形成狭窄通道，让气流产生摩擦。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0066",
+      "ipa": "f",
+      "name": "清唇齿擦音",
+      "kind": "辅音",
+      "features": [
+        "清音",
+        "唇齿",
+        "擦音"
+      ],
+      "tip": "在下唇与上齿之间形成狭窄通道，让气流产生摩擦。通常不伴随声带振动。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "F",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0076",
+      "ipa": "v",
+      "name": "浊唇齿擦音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "唇齿",
+        "擦音"
+      ],
+      "tip": "在下唇与上齿之间形成狭窄通道，让气流产生摩擦。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "V",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-03b8",
+      "ipa": "θ",
+      "name": "清齿擦音",
+      "kind": "辅音",
+      "features": [
+        "清音",
+        "齿",
+        "擦音"
+      ],
+      "tip": "在舌与牙齿附近形成狭窄通道，让气流产生摩擦。通常不伴随声带振动。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "TH",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-00f0",
+      "ipa": "ð",
+      "name": "浊齿擦音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "齿",
+        "擦音"
+      ],
+      "tip": "在舌与牙齿附近形成狭窄通道，让气流产生摩擦。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "DH",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "s",
+      "ipa": "s",
+      "name": "清齿龈擦音",
+      "kind": "辅音",
+      "features": [
+        "清音",
+        "齿龈",
+        "擦音"
+      ],
+      "tip": "在舌与齿龈附近形成狭窄通道，让气流产生摩擦。通常不伴随声带振动。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "S",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-007a",
+      "ipa": "z",
+      "name": "浊齿龈擦音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "齿龈",
+        "擦音"
+      ],
+      "tip": "在舌与齿龈附近形成狭窄通道，让气流产生摩擦。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "Z",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "sh",
+      "ipa": "ʃ",
+      "name": "清龈后擦音",
+      "kind": "辅音",
+      "features": [
+        "清音",
+        "龈后",
+        "擦音"
+      ],
+      "tip": "在齿龈后方形成狭窄通道，让气流产生摩擦。通常不伴随声带振动。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "SH",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0292",
+      "ipa": "ʒ",
+      "name": "浊龈后擦音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "龈后",
+        "擦音"
+      ],
+      "tip": "在齿龈后方形成狭窄通道，让气流产生摩擦。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "ZH",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0282",
+      "ipa": "ʂ",
+      "name": "清卷舌擦音",
+      "kind": "辅音",
+      "features": [
+        "清音",
+        "卷舌",
+        "擦音"
+      ],
+      "tip": "在舌尖卷起或后缩的区域形成狭窄通道，让气流产生摩擦。通常不伴随声带振动。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0290",
+      "ipa": "ʐ",
+      "name": "浊卷舌擦音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "卷舌",
+        "擦音"
+      ],
+      "tip": "在舌尖卷起或后缩的区域形成狭窄通道，让气流产生摩擦。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-00e7",
+      "ipa": "ç",
+      "name": "清硬腭擦音",
+      "kind": "辅音",
+      "features": [
+        "清音",
+        "硬腭",
+        "擦音"
+      ],
+      "tip": "在舌身与硬腭之间形成狭窄通道，让气流产生摩擦。通常不伴随声带振动。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-029d",
+      "ipa": "ʝ",
+      "name": "浊硬腭擦音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "硬腭",
+        "擦音"
+      ],
+      "tip": "在舌身与硬腭之间形成狭窄通道，让气流产生摩擦。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0078",
+      "ipa": "x",
+      "name": "清软腭擦音",
+      "kind": "辅音",
+      "features": [
+        "清音",
+        "软腭",
+        "擦音"
+      ],
+      "tip": "在舌后部与软腭之间形成狭窄通道，让气流产生摩擦。通常不伴随声带振动。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0263",
+      "ipa": "ɣ",
+      "name": "浊软腭擦音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "软腭",
+        "擦音"
+      ],
+      "tip": "在舌后部与软腭之间形成狭窄通道，让气流产生摩擦。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-03c7",
+      "ipa": "χ",
+      "name": "清小舌擦音",
+      "kind": "辅音",
+      "features": [
+        "清音",
+        "小舌",
+        "擦音"
+      ],
+      "tip": "在舌后部与小舌附近形成狭窄通道，让气流产生摩擦。通常不伴随声带振动。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0281",
+      "ipa": "ʁ",
+      "name": "浊小舌擦音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "小舌",
+        "擦音"
+      ],
+      "tip": "在舌后部与小舌附近形成狭窄通道，让气流产生摩擦。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0127",
+      "ipa": "ħ",
+      "name": "清咽擦音",
+      "kind": "辅音",
+      "features": [
+        "清音",
+        "咽",
+        "擦音"
+      ],
+      "tip": "在咽部形成狭窄通道，让气流产生摩擦。通常不伴随声带振动。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0295",
+      "ipa": "ʕ",
+      "name": "浊咽擦音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "咽",
+        "擦音"
+      ],
+      "tip": "在咽部形成狭窄通道，让气流产生摩擦。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0068",
+      "ipa": "h",
+      "name": "清声门擦音",
+      "kind": "辅音",
+      "features": [
+        "清音",
+        "声门",
+        "擦音"
+      ],
+      "tip": "在声门处形成狭窄通道，让气流产生摩擦。通常不伴随声带振动。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "HH",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0266",
+      "ipa": "ɦ",
+      "name": "浊声门擦音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "声门",
+        "擦音"
+      ],
+      "tip": "在声门处形成狭窄通道，让气流产生摩擦。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-026c",
+      "ipa": "ɬ",
+      "name": "清齿龈边擦音",
+      "kind": "辅音",
+      "features": [
+        "清音",
+        "齿龈",
+        "边擦音"
+      ],
+      "tip": "在舌与齿龈附近气流沿舌侧通过并产生摩擦。通常不伴随声带振动。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-026e",
+      "ipa": "ɮ",
+      "name": "浊齿龈边擦音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "齿龈",
+        "边擦音"
+      ],
+      "tip": "在舌与齿龈附近气流沿舌侧通过并产生摩擦。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-028b",
+      "ipa": "ʋ",
+      "name": "浊唇齿近音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "唇齿",
+        "近音"
+      ],
+      "tip": "在下唇与上齿之间发音器官接近，但通常不产生擦音式摩擦。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0279",
+      "ipa": "ɹ",
+      "name": "浊齿龈近音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "齿龈",
+        "近音"
+      ],
+      "tip": "在舌与齿龈附近发音器官接近，但通常不产生擦音式摩擦。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "R",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-027b",
+      "ipa": "ɻ",
+      "name": "浊卷舌近音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "卷舌",
+        "近音"
+      ],
+      "tip": "在舌尖卷起或后缩的区域发音器官接近，但通常不产生擦音式摩擦。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-006a",
+      "ipa": "j",
+      "name": "浊硬腭近音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "硬腭",
+        "近音"
+      ],
+      "tip": "在舌身与硬腭之间发音器官接近，但通常不产生擦音式摩擦。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "Y",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0270",
+      "ipa": "ɰ",
+      "name": "浊软腭近音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "软腭",
+        "近音"
+      ],
+      "tip": "在舌后部与软腭之间发音器官接近，但通常不产生擦音式摩擦。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-006c",
+      "ipa": "l",
+      "name": "浊齿龈边近音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "齿龈",
+        "边近音"
+      ],
+      "tip": "在舌与齿龈附近舌中央形成阻挡，气流从舌侧通过。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "L",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-026d",
+      "ipa": "ɭ",
+      "name": "浊卷舌边近音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "卷舌",
+        "边近音"
+      ],
+      "tip": "在舌尖卷起或后缩的区域舌中央形成阻挡，气流从舌侧通过。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-028e",
+      "ipa": "ʎ",
+      "name": "浊硬腭边近音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "硬腭",
+        "边近音"
+      ],
+      "tip": "在舌身与硬腭之间舌中央形成阻挡，气流从舌侧通过。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-029f",
+      "ipa": "ʟ",
+      "name": "浊软腭边近音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "软腭",
+        "边近音"
+      ],
+      "tip": "在舌后部与软腭之间舌中央形成阻挡，气流从舌侧通过。声带振动参与发音。与相同部位、不同方式的音对照学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0077",
+      "ipa": "w",
+      "name": "浊唇软腭近音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "唇软腭",
+        "近音"
+      ],
+      "tip": "注意复合调音或特殊部位；不能只从相似的拉丁字母猜读。圆唇与舌位共同参与。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "W",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0265",
+      "ipa": "ɥ",
+      "name": "浊唇硬腭近音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "唇硬腭",
+        "近音"
+      ],
+      "tip": "注意复合调音或特殊部位；不能只从相似的拉丁字母猜读。圆唇与舌位共同参与。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-028d",
+      "ipa": "ʍ",
+      "name": "清唇软腭擦音",
+      "kind": "辅音",
+      "features": [
+        "清音",
+        "唇软腭",
+        "擦音"
+      ],
+      "tip": "注意复合调音或特殊部位；不能只从相似的拉丁字母猜读。圆唇与舌位共同参与。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0255",
+      "ipa": "ɕ",
+      "name": "清龈腭擦音",
+      "kind": "辅音",
+      "features": [
+        "清音",
+        "龈腭",
+        "擦音"
+      ],
+      "tip": "注意复合调音或特殊部位；不能只从相似的拉丁字母猜读。具体发音以相应语境和可靠示范为准。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0291",
+      "ipa": "ʑ",
+      "name": "浊龈腭擦音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "龈腭",
+        "擦音"
+      ],
+      "tip": "注意复合调音或特殊部位；不能只从相似的拉丁字母猜读。具体发音以相应语境和可靠示范为准。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-029c",
+      "ipa": "ʜ",
+      "name": "清会厌擦音",
+      "kind": "辅音",
+      "features": [
+        "清音",
+        "会厌",
+        "擦音"
+      ],
+      "tip": "注意复合调音或特殊部位；不能只从相似的拉丁字母猜读。具体发音以相应语境和可靠示范为准。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-02a2",
+      "ipa": "ʢ",
+      "name": "浊会厌擦音或近音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "会厌",
+        "擦音/近音"
+      ],
+      "tip": "注意复合调音或特殊部位；不能只从相似的拉丁字母猜读。具体发音以相应语境和可靠示范为准。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-02a1",
+      "ipa": "ʡ",
+      "name": "会厌塞音",
+      "kind": "辅音",
+      "features": [
+        "会厌",
+        "塞音"
+      ],
+      "tip": "注意复合调音或特殊部位；不能只从相似的拉丁字母猜读。具体发音以相应语境和可靠示范为准。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-027a",
+      "ipa": "ɺ",
+      "name": "齿龈边闪音",
+      "kind": "辅音",
+      "features": [
+        "浊音",
+        "齿龈",
+        "边闪音"
+      ],
+      "tip": "注意复合调音或特殊部位；不能只从相似的拉丁字母猜读。具体发音以相应语境和可靠示范为准。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0267",
+      "ipa": "ɧ",
+      "name": "同时发出的 ʃ 与 x",
+      "kind": "辅音",
+      "features": [
+        "复合调音",
+        "擦音"
+      ],
+      "tip": "注意复合调音或特殊部位；不能只从相似的拉丁字母猜读。具体发音以相应语境和可靠示范为准。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0298",
+      "ipa": "ʘ",
+      "name": "双唇搭嘴音",
+      "kind": "非肺部气流",
+      "features": [
+        "双唇",
+        "搭嘴音"
+      ],
+      "tip": "使用舌部气流机制。不同于把普通塞音用力读出；本条仅列基础符号，实际语言中可叠加其他发音特征。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-01c0",
+      "ipa": "ǀ",
+      "name": "齿搭嘴音",
+      "kind": "非肺部气流",
+      "features": [
+        "齿",
+        "搭嘴音"
+      ],
+      "tip": "使用舌部气流机制。不同于把普通塞音用力读出；本条仅列基础符号，实际语言中可叠加其他发音特征。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-01c3",
+      "ipa": "ǃ",
+      "name": "齿龈/龈后搭嘴音",
+      "kind": "非肺部气流",
+      "features": [
+        "齿龈/龈后",
+        "搭嘴音"
+      ],
+      "tip": "使用舌部气流机制。不同于把普通塞音用力读出；本条仅列基础符号，实际语言中可叠加其他发音特征。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-01c2",
+      "ipa": "ǂ",
+      "name": "腭齿龈搭嘴音",
+      "kind": "非肺部气流",
+      "features": [
+        "腭齿龈",
+        "搭嘴音"
+      ],
+      "tip": "使用舌部气流机制。不同于把普通塞音用力读出；本条仅列基础符号，实际语言中可叠加其他发音特征。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-01c1",
+      "ipa": "ǁ",
+      "name": "齿龈侧搭嘴音",
+      "kind": "非肺部气流",
+      "features": [
+        "齿龈侧",
+        "搭嘴音"
+      ],
+      "tip": "使用舌部气流机制。不同于把普通塞音用力读出；本条仅列基础符号，实际语言中可叠加其他发音特征。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0253",
+      "ipa": "ɓ",
+      "name": "浊双唇内爆音",
+      "kind": "非肺部气流",
+      "features": [
+        "浊音",
+        "双唇",
+        "内爆音"
+      ],
+      "tip": "涉及声门向下运动的气流机制；和肺部气流的普通浊塞音分开学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0257",
+      "ipa": "ɗ",
+      "name": "浊齿/齿龈内爆音",
+      "kind": "非肺部气流",
+      "features": [
+        "浊音",
+        "齿/齿龈",
+        "内爆音"
+      ],
+      "tip": "涉及声门向下运动的气流机制；和肺部气流的普通浊塞音分开学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0284",
+      "ipa": "ʄ",
+      "name": "浊硬腭内爆音",
+      "kind": "非肺部气流",
+      "features": [
+        "浊音",
+        "硬腭",
+        "内爆音"
+      ],
+      "tip": "涉及声门向下运动的气流机制；和肺部气流的普通浊塞音分开学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0260",
+      "ipa": "ɠ",
+      "name": "浊软腭内爆音",
+      "kind": "非肺部气流",
+      "features": [
+        "浊音",
+        "软腭",
+        "内爆音"
+      ],
+      "tip": "涉及声门向下运动的气流机制；和肺部气流的普通浊塞音分开学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-029b",
+      "ipa": "ʛ",
+      "name": "浊小舌内爆音",
+      "kind": "非肺部气流",
+      "features": [
+        "浊音",
+        "小舌",
+        "内爆音"
+      ],
+      "tip": "涉及声门向下运动的气流机制；和肺部气流的普通浊塞音分开学习。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0070-02bc",
+      "ipa": "pʼ",
+      "name": "双唇挤喉音",
+      "kind": "非肺部气流",
+      "features": [
+        "挤喉",
+        "组合记法"
+      ],
+      "tip": "挤喉标记 ʼ 与基础符号组合，使用声门气流机制；不是重音号或普通英文撇号。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0074-02bc",
+      "ipa": "tʼ",
+      "name": "齿龈挤喉音",
+      "kind": "非肺部气流",
+      "features": [
+        "挤喉",
+        "组合记法"
+      ],
+      "tip": "挤喉标记 ʼ 与基础符号组合，使用声门气流机制；不是重音号或普通英文撇号。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-006b-02bc",
+      "ipa": "kʼ",
+      "name": "软腭挤喉音",
+      "kind": "非肺部气流",
+      "features": [
+        "挤喉",
+        "组合记法"
+      ],
+      "tip": "挤喉标记 ʼ 与基础符号组合，使用声门气流机制；不是重音号或普通英文撇号。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0073-02bc",
+      "ipa": "sʼ",
+      "name": "齿龈擦音挤喉音",
+      "kind": "非肺部气流",
+      "features": [
+        "挤喉",
+        "组合记法"
+      ],
+      "tip": "挤喉标记 ʼ 与基础符号组合，使用声门气流机制；不是重音号或普通英文撇号。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0074-0361-0073",
+      "ipa": "t͡s",
+      "name": "清齿龈塞擦音",
+      "kind": "组合音",
+      "features": [
+        "清音",
+        "齿龈",
+        "塞擦音"
+      ],
+      "tip": "闭塞后在同一发音过程中释放为摩擦。连结号 ͡ 表示结合调音，不是两个互不关联的音依次朗读。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0064-0361-007a",
+      "ipa": "d͡z",
+      "name": "浊齿龈塞擦音",
+      "kind": "组合音",
+      "features": [
+        "浊音",
+        "齿龈",
+        "塞擦音"
+      ],
+      "tip": "闭塞后在同一发音过程中释放为摩擦。连结号 ͡ 表示结合调音，不是两个互不关联的音依次朗读。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0074-0361-0283",
+      "ipa": "t͡ʃ",
+      "name": "清龈后塞擦音",
+      "kind": "组合音",
+      "features": [
+        "清音",
+        "龈后",
+        "塞擦音"
+      ],
+      "tip": "闭塞后在同一发音过程中释放为摩擦。连结号 ͡ 表示结合调音，不是两个互不关联的音依次朗读。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "CH",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0064-0361-0292",
+      "ipa": "d͡ʒ",
+      "name": "浊龈后塞擦音",
+      "kind": "组合音",
+      "features": [
+        "浊音",
+        "龈后",
+        "塞擦音"
+      ],
+      "tip": "闭塞后在同一发音过程中释放为摩擦。连结号 ͡ 表示结合调音，不是两个互不关联的音依次朗读。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "JH",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0074-0361-0255",
+      "ipa": "t͡ɕ",
+      "name": "清龈腭塞擦音",
+      "kind": "组合音",
+      "features": [
+        "清音",
+        "龈腭",
+        "塞擦音"
+      ],
+      "tip": "闭塞后在同一发音过程中释放为摩擦。连结号 ͡ 表示结合调音，不是两个互不关联的音依次朗读。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0064-0361-0291",
+      "ipa": "d͡ʑ",
+      "name": "浊龈腭塞擦音",
+      "kind": "组合音",
+      "features": [
+        "浊音",
+        "龈腭",
+        "塞擦音"
+      ],
+      "tip": "闭塞后在同一发音过程中释放为摩擦。连结号 ͡ 表示结合调音，不是两个互不关联的音依次朗读。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0288-0361-0282",
+      "ipa": "ʈ͡ʂ",
+      "name": "清卷舌塞擦音",
+      "kind": "组合音",
+      "features": [
+        "清音",
+        "卷舌",
+        "塞擦音"
+      ],
+      "tip": "闭塞后在同一发音过程中释放为摩擦。连结号 ͡ 表示结合调音，不是两个互不关联的音依次朗读。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0256-0361-0290",
+      "ipa": "ɖ͡ʐ",
+      "name": "浊卷舌塞擦音",
+      "kind": "组合音",
+      "features": [
+        "浊音",
+        "卷舌",
+        "塞擦音"
+      ],
+      "tip": "闭塞后在同一发音过程中释放为摩擦。连结号 ͡ 表示结合调音，不是两个互不关联的音依次朗读。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0070-02b0",
+      "ipa": "pʰ",
+      "name": "送气 p",
+      "kind": "组合音",
+      "features": [
+        "送气",
+        "清音",
+        "组合记法"
+      ],
+      "tip": "在基础音之后带明显送气。普通话拼音中的清音对立常涉及送气，不宜套用英语字母的清浊对应。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0074-02b0",
+      "ipa": "tʰ",
+      "name": "送气 t",
+      "kind": "组合音",
+      "features": [
+        "送气",
+        "清音",
+        "组合记法"
+      ],
+      "tip": "在基础音之后带明显送气。普通话拼音中的清音对立常涉及送气，不宜套用英语字母的清浊对应。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-006b-02b0",
+      "ipa": "kʰ",
+      "name": "送气 k",
+      "kind": "组合音",
+      "features": [
+        "送气",
+        "清音",
+        "组合记法"
+      ],
+      "tip": "在基础音之后带明显送气。普通话拼音中的清音对立常涉及送气，不宜套用英语字母的清浊对应。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0074-0361-0073-02b0",
+      "ipa": "t͡sʰ",
+      "name": "送气 t͡s",
+      "kind": "组合音",
+      "features": [
+        "送气",
+        "清音",
+        "组合记法"
+      ],
+      "tip": "在基础音之后带明显送气。普通话拼音中的清音对立常涉及送气，不宜套用英语字母的清浊对应。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0074-0361-0255-02b0",
+      "ipa": "t͡ɕʰ",
+      "name": "送气 t͡ɕ",
+      "kind": "组合音",
+      "features": [
+        "送气",
+        "清音",
+        "组合记法"
+      ],
+      "tip": "在基础音之后带明显送气。普通话拼音中的清音对立常涉及送气，不宜套用英语字母的清浊对应。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0288-0361-0282-02b0",
+      "ipa": "ʈ͡ʂʰ",
+      "name": "送气 ʈ͡ʂ",
+      "kind": "组合音",
+      "features": [
+        "送气",
+        "清音",
+        "组合记法"
+      ],
+      "tip": "在基础音之后带明显送气。普通话拼音中的清音对立常涉及送气，不宜套用英语字母的清浊对应。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0069-02d0",
+      "ipa": "iː",
+      "name": "长 [i]",
+      "kind": "组合音",
+      "features": [
+        "元音",
+        "长音"
+      ],
+      "tip": "ː 标记音长。某些英语词典的符号写法与实际音质相关，不能只把短元音机械拉长来代替所有长元音。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "IY"
+    },
+    {
+      "id": "ipa-0251-02d0",
+      "ipa": "ɑː",
+      "name": "长 [ɑ]",
+      "kind": "组合音",
+      "features": [
+        "元音",
+        "长音"
+      ],
+      "tip": "ː 标记音长。某些英语词典的符号写法与实际音质相关，不能只把短元音机械拉长来代替所有长元音。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "AA"
+    },
+    {
+      "id": "ipa-0254-02d0",
+      "ipa": "ɔː",
+      "name": "长 [ɔ]",
+      "kind": "组合音",
+      "features": [
+        "元音",
+        "长音"
+      ],
+      "tip": "ː 标记音长。某些英语词典的符号写法与实际音质相关，不能只把短元音机械拉长来代替所有长元音。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "AO"
+    },
+    {
+      "id": "ipa-0075-02d0",
+      "ipa": "uː",
+      "name": "长 [u]",
+      "kind": "组合音",
+      "features": [
+        "元音",
+        "长音"
+      ],
+      "tip": "ː 标记音长。某些英语词典的符号写法与实际音质相关，不能只把短元音机械拉长来代替所有长元音。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "UW"
+    },
+    {
+      "id": "ipa-025c-02d0",
+      "ipa": "ɜː",
+      "name": "长 [ɜ]",
+      "kind": "组合音",
+      "features": [
+        "元音",
+        "长音"
+      ],
+      "tip": "ː 标记音长。某些英语词典的符号写法与实际音质相关，不能只把短元音机械拉长来代替所有长元音。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0065-026a",
+      "ipa": "eɪ",
+      "name": "[e] 向 [ɪ] 滑动",
+      "kind": "组合音",
+      "features": [
+        "双元音",
+        "常见转写"
+      ],
+      "tip": "舌位与音质在一个音节中滑动。这里收录的是常见英语转写组合，具体起止音质、音长和是否保留滑动随口音变化。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "EY",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0061-026a",
+      "ipa": "aɪ",
+      "name": "[a] 向 [ɪ] 滑动",
+      "kind": "组合音",
+      "features": [
+        "双元音",
+        "常见转写"
+      ],
+      "tip": "舌位与音质在一个音节中滑动。这里收录的是常见英语转写组合，具体起止音质、音长和是否保留滑动随口音变化。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "AY",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0254-026a",
+      "ipa": "ɔɪ",
+      "name": "[ɔ] 向 [ɪ] 滑动",
+      "kind": "组合音",
+      "features": [
+        "双元音",
+        "常见转写"
+      ],
+      "tip": "舌位与音质在一个音节中滑动。这里收录的是常见英语转写组合，具体起止音质、音长和是否保留滑动随口音变化。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "OY",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0061-028a",
+      "ipa": "aʊ",
+      "name": "[a] 向 [ʊ] 滑动",
+      "kind": "组合音",
+      "features": [
+        "双元音",
+        "常见转写"
+      ],
+      "tip": "舌位与音质在一个音节中滑动。这里收录的是常见英语转写组合，具体起止音质、音长和是否保留滑动随口音变化。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "AW",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-006f-028a",
+      "ipa": "oʊ",
+      "name": "[o] 向 [ʊ] 滑动",
+      "kind": "组合音",
+      "features": [
+        "双元音",
+        "常见转写"
+      ],
+      "tip": "舌位与音质在一个音节中滑动。这里收录的是常见英语转写组合，具体起止音质、音长和是否保留滑动随口音变化。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "OW",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-0259-028a",
+      "ipa": "əʊ",
+      "name": "[ə] 向 [ʊ] 滑动",
+      "kind": "组合音",
+      "features": [
+        "双元音",
+        "常见转写"
+      ],
+      "tip": "舌位与音质在一个音节中滑动。这里收录的是常见英语转写组合，具体起止音质、音长和是否保留滑动随口音变化。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-026a-0259",
+      "ipa": "ɪə",
+      "name": "[ɪ] 向 [ə] 滑动",
+      "kind": "组合音",
+      "features": [
+        "双元音",
+        "常见转写"
+      ],
+      "tip": "舌位与音质在一个音节中滑动。这里收录的是常见英语转写组合，具体起止音质、音长和是否保留滑动随口音变化。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-0065-0259",
+      "ipa": "eə",
+      "name": "[e] 向 [ə] 滑动",
+      "kind": "组合音",
+      "features": [
+        "双元音",
+        "常见转写"
+      ],
+      "tip": "舌位与音质在一个音节中滑动。这里收录的是常见英语转写组合，具体起止音质、音长和是否保留滑动随口音变化。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-028a-0259",
+      "ipa": "ʊə",
+      "name": "[ʊ] 向 [ə] 滑动",
+      "kind": "组合音",
+      "features": [
+        "双元音",
+        "常见转写"
+      ],
+      "tip": "舌位与音质在一个音节中滑动。这里收录的是常见英语转写组合，具体起止音质、音长和是否保留滑动随口音变化。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-025a",
+      "ipa": "ɚ",
+      "name": "央元音的儿化形式",
+      "kind": "元音",
+      "features": [
+        "儿化",
+        "常见转写"
+      ],
+      "tip": "常见于美式英语非重读音节。符号包含卷舌/儿化性质，不是普通 ə 后面必定另加一个独立 r。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-025d",
+      "ipa": "ɝ",
+      "name": "半低央元音的儿化形式",
+      "kind": "元音",
+      "features": [
+        "儿化",
+        "常见转写"
+      ],
+      "tip": "常见于美式英语重读音节，是儿化元音记法，不属于双元音。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "legacy": "ER",
+      "legacy_note": "既有 en-us 映射，实际音长和口音随英语引擎；不是孤立音的标准示范。"
+    },
+    {
+      "id": "ipa-25cc-0325",
+      "ipa": "◌̥",
+      "name": "清化标记",
+      "kind": "附加符",
+      "features": [
+        "清化",
+        "不能独立发音"
+      ],
+      "tip": "使原符号标示的音清化。示例：[n̥]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̥",
+      "example": "n̥"
+    },
+    {
+      "id": "ipa-25cc-032c",
+      "ipa": "◌̬",
+      "name": "浊化标记",
+      "kind": "附加符",
+      "features": [
+        "浊化",
+        "不能独立发音"
+      ],
+      "tip": "标明声带振动。示例：[s̬]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̬",
+      "example": "s̬"
+    },
+    {
+      "id": "ipa-02b0",
+      "ipa": "ʰ",
+      "name": "送气标记",
+      "kind": "附加符",
+      "features": [
+        "送气",
+        "不能独立发音"
+      ],
+      "tip": "标明释放后的送气。示例：[pʰ]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "ʰ",
+      "example": "pʰ"
+    },
+    {
+      "id": "ipa-25cc-0339",
+      "ipa": "◌̹",
+      "name": "更圆唇标记",
+      "kind": "附加符",
+      "features": [
+        "更圆唇",
+        "不能独立发音"
+      ],
+      "tip": "唇形比基础符号更圆。示例：[ɔ̹]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̹",
+      "example": "ɔ̹"
+    },
+    {
+      "id": "ipa-25cc-031c",
+      "ipa": "◌̜",
+      "name": "较不圆唇标记",
+      "kind": "附加符",
+      "features": [
+        "较不圆唇",
+        "不能独立发音"
+      ],
+      "tip": "唇形比基础符号较不圆。示例：[ɔ̜]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̜",
+      "example": "ɔ̜"
+    },
+    {
+      "id": "ipa-25cc-031f",
+      "ipa": "◌̟",
+      "name": "前移标记",
+      "kind": "附加符",
+      "features": [
+        "前移",
+        "不能独立发音"
+      ],
+      "tip": "调音位置比基础符号更靠前。示例：[u̟]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̟",
+      "example": "u̟"
+    },
+    {
+      "id": "ipa-25cc-0320",
+      "ipa": "◌̠",
+      "name": "后移标记",
+      "kind": "附加符",
+      "features": [
+        "后移",
+        "不能独立发音"
+      ],
+      "tip": "调音位置比基础符号更靠后。示例：[i̠]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̠",
+      "example": "i̠"
+    },
+    {
+      "id": "ipa-25cc-0308",
+      "ipa": "◌̈",
+      "name": "央化标记",
+      "kind": "附加符",
+      "features": [
+        "央化",
+        "不能独立发音"
+      ],
+      "tip": "舌位向央部移动。示例：[ë]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̈",
+      "example": "ë"
+    },
+    {
+      "id": "ipa-25cc-033d",
+      "ipa": "◌̽",
+      "name": "中央化标记",
+      "kind": "附加符",
+      "features": [
+        "中央化",
+        "不能独立发音"
+      ],
+      "tip": "舌位向中央区域移动。示例：[e̽]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̽",
+      "example": "e̽"
+    },
+    {
+      "id": "ipa-25cc-0329",
+      "ipa": "◌̩",
+      "name": "成音节标记",
+      "kind": "附加符",
+      "features": [
+        "成音节",
+        "不能独立发音"
+      ],
+      "tip": "该辅音构成音节核心。示例：[n̩]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̩",
+      "example": "n̩"
+    },
+    {
+      "id": "ipa-25cc-032f",
+      "ipa": "◌̯",
+      "name": "非音节标记",
+      "kind": "附加符",
+      "features": [
+        "非音节",
+        "不能独立发音"
+      ],
+      "tip": "该音不构成音节核心。示例：[i̯]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̯",
+      "example": "i̯"
+    },
+    {
+      "id": "ipa-25cc-0324",
+      "ipa": "◌̤",
+      "name": "气声标记",
+      "kind": "附加符",
+      "features": [
+        "气声",
+        "不能独立发音"
+      ],
+      "tip": "标明气声发声态。示例：[b̤]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̤",
+      "example": "b̤"
+    },
+    {
+      "id": "ipa-25cc-0330",
+      "ipa": "◌̰",
+      "name": "嘎裂声标记",
+      "kind": "附加符",
+      "features": [
+        "嘎裂声",
+        "不能独立发音"
+      ],
+      "tip": "标明嘎裂声发声态。示例：[a̰]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̰",
+      "example": "a̰"
+    },
+    {
+      "id": "ipa-25cc-033c",
+      "ipa": "◌̼",
+      "name": "舌唇标记",
+      "kind": "附加符",
+      "features": [
+        "舌唇",
+        "不能独立发音"
+      ],
+      "tip": "舌与唇形成调音。示例：[t̼]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̼",
+      "example": "t̼"
+    },
+    {
+      "id": "ipa-02b7",
+      "ipa": "ʷ",
+      "name": "唇化标记",
+      "kind": "附加符",
+      "features": [
+        "唇化",
+        "不能独立发音"
+      ],
+      "tip": "伴随唇部的次要调音。示例：[kʷ]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "ʷ",
+      "example": "kʷ"
+    },
+    {
+      "id": "ipa-02b2",
+      "ipa": "ʲ",
+      "name": "腭化标记",
+      "kind": "附加符",
+      "features": [
+        "腭化",
+        "不能独立发音"
+      ],
+      "tip": "伴随硬腭方向的次要调音。示例：[tʲ]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "ʲ",
+      "example": "tʲ"
+    },
+    {
+      "id": "ipa-02e0",
+      "ipa": "ˠ",
+      "name": "软腭化标记",
+      "kind": "附加符",
+      "features": [
+        "软腭化",
+        "不能独立发音"
+      ],
+      "tip": "伴随软腭方向的次要调音。示例：[lˠ]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "ˠ",
+      "example": "lˠ"
+    },
+    {
+      "id": "ipa-02e4",
+      "ipa": "ˤ",
+      "name": "咽化标记",
+      "kind": "附加符",
+      "features": [
+        "咽化",
+        "不能独立发音"
+      ],
+      "tip": "伴随咽部收窄的次要调音。示例：[tˤ]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "ˤ",
+      "example": "tˤ"
+    },
+    {
+      "id": "ipa-25cc-0334",
+      "ipa": "◌̴",
+      "name": "软腭化或咽化标记",
+      "kind": "附加符",
+      "features": [
+        "软腭化或咽化",
+        "不能独立发音"
+      ],
+      "tip": "叠加的软腭化或咽化标记。示例：[l̴]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̴",
+      "example": "l̴"
+    },
+    {
+      "id": "ipa-25cc-031d",
+      "ipa": "◌̝",
+      "name": "升高标记",
+      "kind": "附加符",
+      "features": [
+        "升高",
+        "不能独立发音"
+      ],
+      "tip": "舌位升高，或辅音收窄程度增加。示例：[e̝]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̝",
+      "example": "e̝"
+    },
+    {
+      "id": "ipa-25cc-031e",
+      "ipa": "◌̞",
+      "name": "降低标记",
+      "kind": "附加符",
+      "features": [
+        "降低",
+        "不能独立发音"
+      ],
+      "tip": "舌位降低，或辅音收窄程度减少。示例：[e̞]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̞",
+      "example": "e̞"
+    },
+    {
+      "id": "ipa-25cc-0318",
+      "ipa": "◌̘",
+      "name": "舌根前移标记",
+      "kind": "附加符",
+      "features": [
+        "舌根前移",
+        "不能独立发音"
+      ],
+      "tip": "舌根前移。示例：[e̘]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̘",
+      "example": "e̘"
+    },
+    {
+      "id": "ipa-25cc-0319",
+      "ipa": "◌̙",
+      "name": "舌根后移标记",
+      "kind": "附加符",
+      "features": [
+        "舌根后移",
+        "不能独立发音"
+      ],
+      "tip": "舌根后移。示例：[e̙]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̙",
+      "example": "e̙"
+    },
+    {
+      "id": "ipa-25cc-032a",
+      "ipa": "◌̪",
+      "name": "齿化标记",
+      "kind": "附加符",
+      "features": [
+        "齿化",
+        "不能独立发音"
+      ],
+      "tip": "在齿部发音。示例：[t̪]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̪",
+      "example": "t̪"
+    },
+    {
+      "id": "ipa-25cc-033a",
+      "ipa": "◌̺",
+      "name": "舌尖标记",
+      "kind": "附加符",
+      "features": [
+        "舌尖",
+        "不能独立发音"
+      ],
+      "tip": "使用舌尖调音。示例：[s̺]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̺",
+      "example": "s̺"
+    },
+    {
+      "id": "ipa-25cc-033b",
+      "ipa": "◌̻",
+      "name": "舌叶标记",
+      "kind": "附加符",
+      "features": [
+        "舌叶",
+        "不能独立发音"
+      ],
+      "tip": "使用舌叶调音。示例：[s̻]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̻",
+      "example": "s̻"
+    },
+    {
+      "id": "ipa-25cc-0303",
+      "ipa": "◌̃",
+      "name": "鼻化标记",
+      "kind": "附加符",
+      "features": [
+        "鼻化",
+        "不能独立发音"
+      ],
+      "tip": "气流同时经过鼻腔。示例：[ã]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̃",
+      "example": "ã"
+    },
+    {
+      "id": "ipa-207f",
+      "ipa": "ⁿ",
+      "name": "鼻音释放标记",
+      "kind": "附加符",
+      "features": [
+        "鼻音释放",
+        "不能独立发音"
+      ],
+      "tip": "以鼻音方式释放。示例：[dⁿ]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "ⁿ",
+      "example": "dⁿ"
+    },
+    {
+      "id": "ipa-02e1",
+      "ipa": "ˡ",
+      "name": "舌侧释放标记",
+      "kind": "附加符",
+      "features": [
+        "舌侧释放",
+        "不能独立发音"
+      ],
+      "tip": "以舌侧方式释放。示例：[dˡ]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "ˡ",
+      "example": "dˡ"
+    },
+    {
+      "id": "ipa-25cc-031a",
+      "ipa": "◌̚",
+      "name": "无可闻释放标记",
+      "kind": "附加符",
+      "features": [
+        "无可闻释放",
+        "不能独立发音"
+      ],
+      "tip": "没有可听见的爆破释放。示例：[t̚]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "̚",
+      "example": "t̚"
+    },
+    {
+      "id": "ipa-02de",
+      "ipa": "˞",
+      "name": "儿化标记",
+      "kind": "附加符",
+      "features": [
+        "儿化",
+        "不能独立发音"
+      ],
+      "tip": "标明儿化/卷舌性质。示例：[ə˞]。虚线圆只是显示附加符的位置，不属于实际转写。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "raw": "˞",
+      "example": "ə˞"
+    },
+    {
+      "id": "ipa-02c8",
+      "ipa": "ˈ",
+      "name": "主重音",
+      "kind": "超音段",
+      "features": [
+        "主重音",
+        "标记"
+      ],
+      "tip": "放在重读音节之前。示例：ˈkæt。它是转写标记，不是一个独立的音。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "example": "ˈkæt",
+      "raw": "ˈ"
+    },
+    {
+      "id": "ipa-02cc",
+      "ipa": "ˌ",
+      "name": "次重音",
+      "kind": "超音段",
+      "features": [
+        "次重音",
+        "标记"
+      ],
+      "tip": "放在次重读音节之前。示例：ˌ。它是转写标记，不是一个独立的音。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "example": "ˌ",
+      "raw": "ˌ"
+    },
+    {
+      "id": "ipa-02d0",
+      "ipa": "ː",
+      "name": "长音",
+      "kind": "超音段",
+      "features": [
+        "长音",
+        "标记"
+      ],
+      "tip": "增加音长。示例：iː。它是转写标记，不是一个独立的音。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "example": "iː",
+      "raw": "ː"
+    },
+    {
+      "id": "ipa-02d1",
+      "ipa": "ˑ",
+      "name": "半长音",
+      "kind": "超音段",
+      "features": [
+        "半长音",
+        "标记"
+      ],
+      "tip": "标明半长音。示例：iˑ。它是转写标记，不是一个独立的音。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "example": "iˑ",
+      "raw": "ˑ"
+    },
+    {
+      "id": "ipa-25cc-0306",
+      "ipa": "◌̆",
+      "name": "超短音",
+      "kind": "超音段",
+      "features": [
+        "超短音",
+        "标记"
+      ],
+      "tip": "标明超短音。示例：ă。它是转写标记，不是一个独立的音。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "example": "ă",
+      "raw": "̆"
+    },
+    {
+      "id": "ipa-002e",
+      "ipa": ".",
+      "name": "音节边界",
+      "kind": "超音段",
+      "features": [
+        "音节边界",
+        "标记"
+      ],
+      "tip": "分隔音节。示例：a.ta。它是转写标记，不是一个独立的音。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "example": "a.ta",
+      "raw": "."
+    },
+    {
+      "id": "ipa-007c",
+      "ipa": "|",
+      "name": "小韵律组边界",
+      "kind": "超音段",
+      "features": [
+        "小韵律组边界",
+        "标记"
+      ],
+      "tip": "标明较小的韵律分组。示例：|。它是转写标记，不是一个独立的音。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "example": "|",
+      "raw": "|"
+    },
+    {
+      "id": "ipa-2016",
+      "ipa": "‖",
+      "name": "大韵律组边界",
+      "kind": "超音段",
+      "features": [
+        "大韵律组边界",
+        "标记"
+      ],
+      "tip": "标明较大的韵律分组。示例：‖。它是转写标记，不是一个独立的音。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "example": "‖",
+      "raw": "‖"
+    },
+    {
+      "id": "ipa-25cc-203f-25cc",
+      "ipa": "◌‿◌",
+      "name": "连读",
+      "kind": "超音段",
+      "features": [
+        "连读",
+        "标记"
+      ],
+      "tip": "表示没有间断的连接。示例：a‿a。它是转写标记，不是一个独立的音。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "example": "a‿a",
+      "raw": "‿"
+    },
+    {
+      "id": "ipa-25cc-0361-25cc",
+      "ipa": "◌͡◌",
+      "name": "上连结号",
+      "kind": "超音段",
+      "features": [
+        "上连结号",
+        "标记"
+      ],
+      "tip": "连接塞擦音或双重调音。示例：t͡s。它是转写标记，不是一个独立的音。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "example": "t͡s",
+      "raw": "͡"
+    },
+    {
+      "id": "ipa-25cc-035c-25cc",
+      "ipa": "◌͜◌",
+      "name": "下连结号",
+      "kind": "超音段",
+      "features": [
+        "下连结号",
+        "标记"
+      ],
+      "tip": "连接塞擦音或双重调音。示例：t͜s。它是转写标记，不是一个独立的音。",
+      "common": false,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+      "example": "t͜s",
+      "raw": "͜"
+    },
+    {
+      "id": "ipa-02e5",
+      "ipa": "˥",
+      "name": "高平标记",
+      "kind": "声调",
+      "features": [
+        "高平",
+        "相对音高"
+      ],
+      "tip": "声调字母表示相对音高或轮廓，不是固定赫兹。调值数字、调类编号、实际语流变调应分开；普通话第三声也不能在所有语境都机械读成完整曲折调。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-02e6",
+      "ipa": "˦",
+      "name": "半高平标记",
+      "kind": "声调",
+      "features": [
+        "半高平",
+        "相对音高"
+      ],
+      "tip": "声调字母表示相对音高或轮廓，不是固定赫兹。调值数字、调类编号、实际语流变调应分开；普通话第三声也不能在所有语境都机械读成完整曲折调。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-02e7",
+      "ipa": "˧",
+      "name": "中平标记",
+      "kind": "声调",
+      "features": [
+        "中平",
+        "相对音高"
+      ],
+      "tip": "声调字母表示相对音高或轮廓，不是固定赫兹。调值数字、调类编号、实际语流变调应分开；普通话第三声也不能在所有语境都机械读成完整曲折调。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-02e8",
+      "ipa": "˨",
+      "name": "半低平标记",
+      "kind": "声调",
+      "features": [
+        "半低平",
+        "相对音高"
+      ],
+      "tip": "声调字母表示相对音高或轮廓，不是固定赫兹。调值数字、调类编号、实际语流变调应分开；普通话第三声也不能在所有语境都机械读成完整曲折调。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-02e9",
+      "ipa": "˩",
+      "name": "低平标记",
+      "kind": "声调",
+      "features": [
+        "低平",
+        "相对音高"
+      ],
+      "tip": "声调字母表示相对音高或轮廓，不是固定赫兹。调值数字、调类编号、实际语流变调应分开；普通话第三声也不能在所有语境都机械读成完整曲折调。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-02e9-02e5",
+      "ipa": "˩˥",
+      "name": "升调标记",
+      "kind": "声调",
+      "features": [
+        "升调",
+        "相对音高"
+      ],
+      "tip": "声调字母表示相对音高或轮廓，不是固定赫兹。调值数字、调类编号、实际语流变调应分开；普通话第三声也不能在所有语境都机械读成完整曲折调。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-02e5-02e9",
+      "ipa": "˥˩",
+      "name": "降调标记",
+      "kind": "声调",
+      "features": [
+        "降调",
+        "相对音高"
+      ],
+      "tip": "声调字母表示相对音高或轮廓，不是固定赫兹。调值数字、调类编号、实际语流变调应分开；普通话第三声也不能在所有语境都机械读成完整曲折调。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-02e7-02e5",
+      "ipa": "˧˥",
+      "name": "高升标记",
+      "kind": "声调",
+      "features": [
+        "高升",
+        "相对音高"
+      ],
+      "tip": "声调字母表示相对音高或轮廓，不是固定赫兹。调值数字、调类编号、实际语流变调应分开；普通话第三声也不能在所有语境都机械读成完整曲折调。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-02e9-02e7",
+      "ipa": "˩˧",
+      "name": "低升标记",
+      "kind": "声调",
+      "features": [
+        "低升",
+        "相对音高"
+      ],
+      "tip": "声调字母表示相对音高或轮廓，不是固定赫兹。调值数字、调类编号、实际语流变调应分开；普通话第三声也不能在所有语境都机械读成完整曲折调。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-02e7-02e6-02e8",
+      "ipa": "˧˦˨",
+      "name": "升降标记",
+      "kind": "声调",
+      "features": [
+        "升降",
+        "相对音高"
+      ],
+      "tip": "声调字母表示相对音高或轮廓，不是固定赫兹。调值数字、调类编号、实际语流变调应分开；普通话第三声也不能在所有语境都机械读成完整曲折调。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-a71c",
+      "ipa": "ꜜ",
+      "name": "降阶标记",
+      "kind": "声调",
+      "features": [
+        "降阶",
+        "相对音高"
+      ],
+      "tip": "声调字母表示相对音高或轮廓，不是固定赫兹。调值数字、调类编号、实际语流变调应分开；普通话第三声也不能在所有语境都机械读成完整曲折调。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-a71b",
+      "ipa": "ꜛ",
+      "name": "升阶标记",
+      "kind": "声调",
+      "features": [
+        "升阶",
+        "相对音高"
+      ],
+      "tip": "声调字母表示相对音高或轮廓，不是固定赫兹。调值数字、调类编号、实际语流变调应分开；普通话第三声也不能在所有语境都机械读成完整曲折调。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-2197",
+      "ipa": "↗",
+      "name": "整体上升标记",
+      "kind": "声调",
+      "features": [
+        "整体上升",
+        "相对音高"
+      ],
+      "tip": "声调字母表示相对音高或轮廓，不是固定赫兹。调值数字、调类编号、实际语流变调应分开；普通话第三声也不能在所有语境都机械读成完整曲折调。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    },
+    {
+      "id": "ipa-2198",
+      "ipa": "↘",
+      "name": "整体下降标记",
+      "kind": "声调",
+      "features": [
+        "整体下降",
+        "相对音高"
+      ],
+      "tip": "声调字母表示相对音高或轮廓，不是固定赫兹。调值数字、调类编号、实际语流变调应分开；普通话第三声也不能在所有语境都机械读成完整曲折调。",
+      "common": true,
+      "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html"
+    }
+  ],
+  "samples": [
+    {
+      "id": "commons-i-01",
+      "phone": "i",
+      "file": "media/commons-i-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Close_front_unrounded_vowel.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/91/Close_front_unrounded_vowel.ogg",
+      "author": "Denelson83",
+      "transcription": "[i]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "revision": "1224085248",
+      "sha256": "b56dd3aaa59b5a7b1dc61892d1386652d5937fb0eccca8fe8e7faaea6b90b69d",
+      "bytes": 12846,
+      "retrieved": "2026-10-20",
+      "changes": "原文件，未裁剪或转码",
+      "review": "来源页标注已核对；未经专家听音审定"
+    },
+    {
+      "id": "commons-y-01",
+      "phone": "y",
+      "file": "media/commons-y-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Close_front_rounded_vowel.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Close_front_rounded_vowel.ogg",
+      "author": "Denelson83",
+      "transcription": "[y]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "revision": "862346504",
+      "sha256": "bb9e0d282833df34798417b028c0d00683a67bcdb24e89a7e930221570224d4b",
+      "bytes": 12976,
+      "retrieved": "2026-10-20",
+      "changes": "原文件，未裁剪或转码",
+      "review": "来源页标注已核对；未经专家听音审定"
+    },
+    {
+      "id": "commons-ipa-026f-01",
+      "phone": "ipa-026f",
+      "file": "media/commons-ipa-026f-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Close_back_unrounded_vowel.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Close_back_unrounded_vowel.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Close_back_unrounded_vowel.ogg",
+      "author": "No machine-readable author provided. Denelson83 assumed (based on copyright claims).",
+      "title": "Close back unrounded vowel",
+      "transcription": "目标 [ɯ]（完整语境见来源说明）",
+      "description": "Close back unrounded vowel, [ɯ].  Recorded by Denelson83.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2005-08-10T02:13:41Z",
+      "source_sha1": "fd21d4e105075953cd5e897f38152753cfd47d70",
+      "sha256": "d3c2519e9146a9899d21d7c4ac18224e98d2546c954e1d9b5095a6b5613b4573",
+      "bytes": 12050,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-u-01",
+      "phone": "u",
+      "file": "media/commons-u-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Close_back_rounded_vowel.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Close_back_rounded_vowel.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Close_back_rounded_vowel.ogg",
+      "author": "No machine-readable author provided. Denelson83 assumed (based on copyright claims).",
+      "title": "Close back rounded vowel",
+      "transcription": "目标 [u]（完整语境见来源说明）",
+      "description": "Close back rounded vowel, [u].  Recorded by Denelson83.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2005-07-20T06:59:41Z",
+      "source_sha1": "ec885fb9088c69e0ceed6c41cec7deb86dce4275",
+      "sha256": "3597a60cbf5197882365d58a4251db925f9f6855ba8c612e870817cb9eab8bac",
+      "bytes": 13042,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-026a-01",
+      "phone": "ipa-026a",
+      "file": "media/commons-ipa-026a-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Near-close_near-front_unrounded_vowel.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Near-close_near-front_unrounded_vowel.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Near-close_near-front_unrounded_vowel.ogg",
+      "author": "No machine-readable author provided. Denelson83 assumed (based on copyright claims).",
+      "title": "Near-close near-front unrounded vowel",
+      "transcription": "目标 [ɪ]（完整语境见来源说明）",
+      "description": "Near-close near-front unrounded vowel, [ɪ].  Recorded by Denelson83.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2005-07-20T06:59:58Z",
+      "source_sha1": "90b0522dcb269043398b5c841cad38cc83083621",
+      "sha256": "3c07d0a3b413821a926d46286c7631de22119e5dff24f1971bb46b577cb5cbee",
+      "bytes": 13435,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-028a-01",
+      "phone": "ipa-028a",
+      "file": "media/commons-ipa-028a-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Near-close_near-back_rounded_vowel.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Near-close_near-back_rounded_vowel.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Near-close_near-back_rounded_vowel.ogg",
+      "author": "No machine-readable author provided. Denelson83 assumed (based on copyright claims).",
+      "title": "Near-close near-back rounded vowel",
+      "transcription": "目标 [ʊ]（完整语境见来源说明）",
+      "description": "Near-close near-back rounded vowel, [ʊ].  Recorded by Denelson83.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2026-04-17T17:18:03Z",
+      "source_sha1": "a13e1766302a657f906d31104975c87e0b5a3587",
+      "sha256": "63673408c8fee51b24023fa10a0728e3e2f2a1cbb2c6492f59bcdb7824ba0b92",
+      "bytes": 12599,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-0264-01",
+      "phone": "ipa-0264",
+      "file": "media/commons-ipa-0264-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Close-mid_back_unrounded_vowel.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/26/Close-mid_back_unrounded_vowel.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Close-mid_back_unrounded_vowel.ogg",
+      "author": "No machine-readable author provided. Denelson83 assumed (based on copyright claims).",
+      "title": "Close-mid back unrounded vowel",
+      "transcription": "目标 [ɤ]（完整语境见来源说明）",
+      "description": "Close-mid back unrounded vowel, [ɤ]. Recorded by Denelson83.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2026-04-17T17:16:45Z",
+      "source_sha1": "aba8561b2e66e357f8a7e6c323b73eed2014ce2d",
+      "sha256": "dad5f4f95989b125ddcfb15dfe0b007b7bc3ab967093dfc1564e785ae1f23ab0",
+      "bytes": 15386,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-006f-01",
+      "phone": "ipa-006f",
+      "file": "media/commons-ipa-006f-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Close-mid_back_rounded_vowel.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/84/Close-mid_back_rounded_vowel.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Close-mid_back_rounded_vowel.ogg",
+      "author": "No machine-readable author provided. Denelson83 assumed (based on copyright claims).",
+      "title": "Close-mid back rounded vowel",
+      "transcription": "目标 [o]（完整语境见来源说明）",
+      "description": "Close-mid back rounded vowel, [o]. Recorded by Denelson83.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2026-04-17T17:17:06Z",
+      "source_sha1": "6e648d7e4aaa94eb9332d5b92e2e9f802213c494",
+      "sha256": "cef0c5c4b905afac7d4405b6838ca310d4035a05e6731cb113e349b29ed23c26",
+      "bytes": 11972,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-025c-01",
+      "phone": "ipa-025c",
+      "file": "media/commons-ipa-025c-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Open-mid_central_unrounded_vowel.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/01/Open-mid_central_unrounded_vowel.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Open-mid_central_unrounded_vowel.ogg",
+      "author": "No machine-readable author provided. Denelson83 assumed (based on copyright claims).",
+      "title": "Open-mid central unrounded vowel",
+      "transcription": "目标 [ɜ]（完整语境见来源说明）",
+      "description": "Open-mid central unrounded vowel, [ɜ]. Recorded by Denelson83.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2022-01-08T22:27:27Z",
+      "source_sha1": "05536b10548e13bca862e9789380ed9cc439a16b",
+      "sha256": "61ef6ef9a16f9b24a3238e13a06d38292bf07b32d8845f962ae5e8480de3e6e3",
+      "bytes": 13698,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-0250-01",
+      "phone": "ipa-0250",
+      "file": "media/commons-ipa-0250-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Near-open_central_unrounded_vowel.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/22/Near-open_central_unrounded_vowel.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Near-open_central_unrounded_vowel.ogg",
+      "author": "No machine-readable author provided. Denelson83 assumed (based on copyright claims).",
+      "title": "Near-open central unrounded vowel",
+      "transcription": "目标 [ɐ]（完整语境见来源说明）",
+      "description": "Near-open central unrounded vowel, [ɐ]. Recorded by Denelson83.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2022-01-21T18:29:17Z",
+      "source_sha1": "22ba4684bc7974a6d8249ca64c20747c5d4b642e",
+      "sha256": "c59504c2c3fea47f58aeb7676477e9fdb35bb5bfd5d24bcabc937cff69b1863f",
+      "bytes": 12400,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-a-01",
+      "phone": "a",
+      "file": "media/commons-a-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Open_front_unrounded_vowel.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/65/Open_front_unrounded_vowel.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Open_front_unrounded_vowel.ogg",
+      "author": "No machine-readable author provided.  Denelson83 assumed (based on copyright claims).",
+      "title": "Open front unrounded vowel",
+      "transcription": "目标 [a]（完整语境见来源说明）",
+      "description": "Open front unrounded vowel, [a].  Recorded by Denelson83.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2026-04-17T17:17:50Z",
+      "source_sha1": "ee33026172662d8e770c2965cc0958938cbec25e",
+      "sha256": "bfb25c2357cbd18b1a906712b676fb3a878682218514e0c3c68975c81a40b06f",
+      "bytes": 13748,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-0251-01",
+      "phone": "ipa-0251",
+      "file": "media/commons-ipa-0251-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Open_back_unrounded_vowel.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Open_back_unrounded_vowel.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Open_back_unrounded_vowel.ogg",
+      "author": "No machine-readable author provided. Denelson83 assumed (based on copyright claims).",
+      "title": "Open back unrounded vowel",
+      "transcription": "目标 [ɑ]（完整语境见来源说明）",
+      "description": "Open back unrounded vowel, [ɑ]. Recorded by Denelson83.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2026-04-17T17:17:25Z",
+      "source_sha1": "2092f4fb872817eaa00a6df73cb0828038dd5462",
+      "sha256": "a944c747247ad150890afaefb0f3fdc6ddb00e97e770dab32fac76a728f3e562",
+      "bytes": 12732,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-0294-01",
+      "phone": "ipa-0294",
+      "file": "media/commons-ipa-0294-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Glottal_stop.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Glottal_stop.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Glottal_stop.ogg",
+      "author": "No machine-readable author provided. Peter Isotalo assumed (based on copyright claims).",
+      "title": "Glottal stop",
+      "transcription": "目标 [ʔ]（完整语境见来源说明）",
+      "description": "Recorded by Peter Isotalo.\nPronunciation of a glottal stop [ʔ] before an [a] and between two [a]s.\n\n[ʔaː ʔaˈʔaː]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2005-05-02T16:45:21Z",
+      "source_sha1": "7bbefb6081d43fae430bf932419a72d10b96f172",
+      "sha256": "31d741584d83bc812bba323ddd3ec462dcd95d9de101990458c15eeda9503863",
+      "bytes": 25150,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-p-01",
+      "phone": "p",
+      "file": "media/commons-p-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Voiceless_bilabial_plosive.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/51/Voiceless_bilabial_plosive.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Voiceless_bilabial_plosive.ogg",
+      "author": "Peter Isotalo",
+      "title": "Voiceless bilabial plosive",
+      "transcription": "目标 [p]（完整语境见来源说明）",
+      "description": "Recorded by Peter Isotalo.\n\nPronunciation of a voiceless bilabial plosive, [p].",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2005-06-23T09:39:48Z",
+      "source_sha1": "d130da4673b9eca7f038cdb43ea9db83145a08e9",
+      "sha256": "576ae283995962f746a390fbc4461c01f6ce1e296c831d7beb9e1907acffa936",
+      "bytes": 20166,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-b-01",
+      "phone": "b",
+      "file": "media/commons-b-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Voiced_bilabial_plosive.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Voiced_bilabial_plosive.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Voiced_bilabial_plosive.ogg",
+      "author": "Peter Isotalo",
+      "title": "Voiced bilabial plosive",
+      "transcription": "目标 [b]（完整语境见来源说明）",
+      "description": "Recorded by Peter Isotalo.\n\nPronunciation of a voiced bilabial plosive, [b].",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2005-05-02T17:01:00Z",
+      "source_sha1": "67978441b5165b5ea3663d0090822509c8399489",
+      "sha256": "a91f7aee6c44ad70cbbf9d298d7b572cbf77afcb6923b3e3b9f4f6c91f9e7f53",
+      "bytes": 25203,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-0074-01",
+      "phone": "ipa-0074",
+      "file": "media/commons-ipa-0074-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Voiceless_alveolar_plosive.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/02/Voiceless_alveolar_plosive.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Voiceless_alveolar_plosive.ogg",
+      "author": "Peter Isotalo",
+      "title": "Voiceless alveolar plosive",
+      "transcription": "目标 [t]（完整语境见来源说明）",
+      "description": "Recorded by Peter Isotalo.\n\nPronunciation of a voiceless alveolar plosive, [ata] between two [a]s.\n\n[ata]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2005-05-02T17:16:58Z",
+      "source_sha1": "1c4c92df805583d5584ac4b92ace40f32cca675b",
+      "sha256": "b67b7ae2c801ce37bc399c68473341ba6eba1e92e9a828a40583c46594f3d0c6",
+      "bytes": 27066,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-0064-01",
+      "phone": "ipa-0064",
+      "file": "media/commons-ipa-0064-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Voiced_alveolar_plosive.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/01/Voiced_alveolar_plosive.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Voiced_alveolar_plosive.ogg",
+      "author": "Peter Isotalo",
+      "title": "Voiced alveolar plosive",
+      "transcription": "目标 [d]（完整语境见来源说明）",
+      "description": "Recorded by Peter Isotalo.\n\nPronunciation of a voiced alveolar plosive, [d] between two [a]s.\n\n[ada]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2005-05-02T17:01:21Z",
+      "source_sha1": "1064d586cd6b2cba715833eabf933784e8e7b668",
+      "sha256": "9d833251f2ae491d1173bfa432eb591e998879e84cd2043d4eb6158fcec99269",
+      "bytes": 26213,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-006b-01",
+      "phone": "ipa-006b",
+      "file": "media/commons-ipa-006b-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Voiceless_velar_plosive.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Voiceless_velar_plosive.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Voiceless_velar_plosive.ogg",
+      "author": "Peter Isotalo",
+      "title": "Voiceless velar plosive",
+      "transcription": "目标 [k]（完整语境见来源说明）",
+      "description": "Recorded by Peter Isotalo.\n\nPronunciation of a voiceless velar plosive, [aka] between two [a]s.\n\n[aka]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2005-05-02T17:32:20Z",
+      "source_sha1": "7bf30f4f53de17f555289d4d099fcc7b7da71392",
+      "sha256": "5285ace1a53693315f32ad2c5faa9f87efe8690396685562877309a93dd9ecec",
+      "bytes": 25409,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-006d-01",
+      "phone": "ipa-006d",
+      "file": "media/commons-ipa-006d-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bilabial_nasal.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bilabial_nasal.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Bilabial_nasal.ogg",
+      "author": "Peter Isotalo",
+      "title": "Bilabial nasal",
+      "transcription": "目标 [m]（完整语境见来源说明）",
+      "description": "Recorded by Peter Isotalo.\n\nPronunciation of a bilabial nasal, [m].",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2005-05-02T16:41:43Z",
+      "source_sha1": "9aa284e454f590dd1cce25dbd4da61faef2f1af7",
+      "sha256": "91092606944ea851ffc5c67d485fb26bae8ec5f4adaf86e58a1a7b4bfeb4d9be",
+      "bytes": 24826,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-006e-01",
+      "phone": "ipa-006e",
+      "file": "media/commons-ipa-006e-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Alveolar_nasal.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/29/Alveolar_nasal.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Alveolar_nasal.ogg",
+      "author": "Peter Isotalo",
+      "title": "Alveolar nasal",
+      "transcription": "目标 [n]（完整语境见来源说明）",
+      "description": "Recorded by Peter Isotalo.\n\nPronunciation of a velar nasal,  between two [a]s.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2006-01-08T13:42:31Z",
+      "source_sha1": "086d166308ec025f1c92de3021f54bc2d80562fc",
+      "sha256": "ada5d9e78502373e5e7108beee59d8fd74b88cb0c67798050ebd1df01b4f9c03",
+      "bytes": 28367,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-014b-01",
+      "phone": "ipa-014b",
+      "file": "media/commons-ipa-014b-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Velar_nasal.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/39/Velar_nasal.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Velar_nasal.ogg",
+      "author": "Peter Isotalo",
+      "title": "Velar nasal",
+      "transcription": "目标 [ŋ]（完整语境见来源说明）",
+      "description": "Recorded by Peter Isotalo.\n\nPronunciation of a velar nasal, .",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2005-05-02T16:57:16Z",
+      "source_sha1": "2a61afbbfddff3ee4c9caf9827bd0829dd7b44de",
+      "sha256": "6383b1c423d6bc38bf4628a88d768be48a9466f57282194df02ef84c34e09f25",
+      "bytes": 24477,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-0072-01",
+      "phone": "ipa-0072",
+      "file": "media/commons-ipa-0072-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Alveolar_trill.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Alveolar_trill.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Alveolar_trill.ogg",
+      "author": "Peter Isotalo",
+      "title": "Alveolar trill",
+      "transcription": "目标 [r]（完整语境见来源说明）",
+      "description": "Recorded by Peter Isotalo.\n\nPronunciation of a alveolar trill, [r] between two [a]s.\n\n[ra ara]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2005-05-02T16:37:44Z",
+      "source_sha1": "3bce8f650d55733a8b4513847742fe5309f6a59b",
+      "sha256": "e0030489fd63812e6b3b4f493577b94c936ae00d5181d3d93a6c6657f654e30f",
+      "bytes": 25254,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-0066-01",
+      "phone": "ipa-0066",
+      "file": "media/commons-ipa-0066-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Voiceless_labiodental_fricative.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/33/Voiceless_labiodental_fricative.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Voiceless_labiodental_fricative.ogg",
+      "author": "Peter Isotalo",
+      "title": "Voiceless labiodental fricative",
+      "transcription": "目标 [f]（完整语境见来源说明）",
+      "description": "Recorded by Peter Isotalo.\n\nPronunciation of a voiceless labiodental fricative, [f] between two [a]s.\n\n[afa]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2005-04-15T15:25:39Z",
+      "source_sha1": "ee060dc62b68ac348f87ab6afb511460855226b3",
+      "sha256": "72176c9094f87ee551ad6c2b280a378a5526b2829b4baf6654c1a093511886a0",
+      "bytes": 11466,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-0076-01",
+      "phone": "ipa-0076",
+      "file": "media/commons-ipa-0076-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Voiced_labiodental_fricative.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/85/Voiced_labiodental_fricative.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Voiced_labiodental_fricative.ogg",
+      "author": "Peter Isotalo",
+      "title": "Voiced labiodental fricative",
+      "transcription": "目标 [v]（完整语境见来源说明）",
+      "description": "Recorded by Peter Isotalo.\n\nPronunciation of a voiced labiodental fricative, [ava] between two [a]s.\n\n[ava]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2005-04-17T20:02:39Z",
+      "source_sha1": "317301036b1d806633252ca25045dcb201409c98",
+      "sha256": "35a898b339b2dc5760604283f59aa955e0f454ae4d63a476724b98c25b9d57c3",
+      "bytes": 11193,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-03b8-01",
+      "phone": "ipa-03b8",
+      "file": "media/commons-ipa-03b8-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Voiceless_dental_fricative.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/80/Voiceless_dental_fricative.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Voiceless_dental_fricative.ogg",
+      "author": "Peter Isotalo",
+      "title": "Voiceless dental fricative",
+      "transcription": "目标 [θ]（完整语境见来源说明）",
+      "description": "Recorded by Peter Isotalo.\n\nPronunciation of a voiceless dental fricative,  between two [a]s.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2006-01-08T14:11:17Z",
+      "source_sha1": "e051a6c6a050e6a1b9741f1e53ea92a421d0374a",
+      "sha256": "4b26723abc71bf8905e0f5b2414f1abc0233f7edf968a095b04a7320fa119b10",
+      "bytes": 27175,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-00f0-01",
+      "phone": "ipa-00f0",
+      "file": "media/commons-ipa-00f0-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Voiced_dental_fricative.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Voiced_dental_fricative.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Voiced_dental_fricative.ogg",
+      "author": "Peter Isotalo",
+      "title": "Voiced dental fricative",
+      "transcription": "目标 [ð]（完整语境见来源说明）",
+      "description": "Recorded by Peter Isotalo.\n\nPronunciation of a voiced dental fricative,  between two [a]s.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2006-01-08T14:12:10Z",
+      "source_sha1": "7c897f55a3b92c8fb4edcc7946c51c7f5ae787e9",
+      "sha256": "e89b3ec56d6476975aa5ffe7c7c47931e51f3c4cd3ff4b72fb2f76587bfdf058",
+      "bytes": 28539,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-007a-01",
+      "phone": "ipa-007a",
+      "file": "media/commons-ipa-007a-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Voiced_alveolar_sibilant.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Voiced_alveolar_sibilant.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Voiced_alveolar_fricative.ogg",
+      "author": "Peter Isotalo",
+      "title": "Voiced alveolar sibilant",
+      "transcription": "目标 [z]（完整语境见来源说明）",
+      "description": "Recorded by Peter Isotalo.\n\nPronunciation of a voiced alveolar fricative,  between two [a]s.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2005-05-02T16:58:35Z",
+      "source_sha1": "aa501c317e153a943b6bba1c41e3e7fd92edc956",
+      "sha256": "8bc0a84bd9b3aec19f6aad28227147a8f9324c1238d3fb936d4bd3493a59dee5",
+      "bytes": 28575,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-0078-01",
+      "phone": "ipa-0078",
+      "file": "media/commons-ipa-0078-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Voiceless_velar_fricative.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Voiceless_velar_fricative.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Voiceless_velar_fricative.ogg",
+      "author": "Peter Isotalo",
+      "title": "Voiceless velar fricative",
+      "transcription": "目标 [x]（完整语境见来源说明）",
+      "description": "Recorded by Peter Isotalo.\n\nPronunciation of a Voiceless velar fricative, [x], between two [a]s.\n\n[xa axa]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2005-05-02T17:45:42Z",
+      "source_sha1": "b03bd6116613b536f386fb53d51491a72d38db28",
+      "sha256": "2ced33c160ef2d3c4b38346d0d2a417feb983c718f27dbc5383d5ac8fafd54eb",
+      "bytes": 24957,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-0068-01",
+      "phone": "ipa-0068",
+      "file": "media/commons-ipa-0068-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Voiceless_glottal_fricative.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/da/Voiceless_glottal_fricative.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Voiceless_glottal_fricative.ogg",
+      "author": "Peter Isotalo",
+      "title": "Voiceless glottal fricative",
+      "transcription": "目标 [h]（完整语境见来源说明）",
+      "description": "Recorded by Peter Isotalo.\n\nPronunciation of a voiceless glottal fricative, [h] between two [a]s.\n\n[aha]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2005-05-02T17:24:37Z",
+      "source_sha1": "82a56b02f8411629dcee4a61b5b2fb88cf41dc75",
+      "sha256": "c481ccf55706f43cac3666ae5546c636f7c826482f802e8327408eddf8034ed8",
+      "bytes": 25573,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-027b-01",
+      "phone": "ipa-027b",
+      "file": "media/commons-ipa-027b-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Retroflex_approximant.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Retroflex_approximant.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Retroflex_approximant.ogg",
+      "author": "Karmosin",
+      "title": "Retroflex approximant",
+      "transcription": "目标 [ɻ]（完整语境见来源说明）",
+      "description": "Pronunciation of a retroflex  approximant, [ɻ]: [ɻa aɻa].",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2018-01-19T18:50:42Z",
+      "source_sha1": "ff5a3ac7231aa747f8f880ced074b4abf7f5a84d",
+      "sha256": "52490a83be524818cd1d5bd3312e28b816cb7f6534639dafab4b5d296f9f8e63",
+      "bytes": 24883,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-006c-01",
+      "phone": "ipa-006c",
+      "file": "media/commons-ipa-006c-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Alveolar_lateral_approximant.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Alveolar_lateral_approximant.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Alveolar_lateral_approximant.ogg",
+      "author": "Peter Isotalo",
+      "title": "Alveolar lateral approximant",
+      "transcription": "目标 [l]（完整语境见来源说明）",
+      "description": "Recorded by Peter Isotalo.\n\nPronunciation of a alveolar lateral approximant, [l] between two [a]s.\n\n[ala]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2005-05-02T16:37:23Z",
+      "source_sha1": "c72c45678fbca0aca52b98fed9b1977b648de3b9",
+      "sha256": "b1978e058755b7da635661119d48223ec67ddeda04237084bac3bc57b3197c35",
+      "bytes": 26338,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-0077-01",
+      "phone": "ipa-0077",
+      "file": "media/commons-ipa-0077-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Voiced_labio-velar_approximant.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Voiced_labio-velar_approximant.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Voiced_labio-velar_approximant.ogg",
+      "author": "Peter Isotalo",
+      "title": "Voiced labio-velar approximant",
+      "transcription": "目标 [w]（完整语境见来源说明）",
+      "description": "Recorded by Peter Isotalo.\n\nPronunciation of a voiced labio-velar approximant, [w].",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2005-05-02T17:07:23Z",
+      "source_sha1": "fc084012c3a164140f17149502fde6badc2a026c",
+      "sha256": "070046d6e0b65cb956fc104b294c0abff3004333c1fc1012dcca60c7f77f8fc8",
+      "bytes": 22122,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-0255-01",
+      "phone": "ipa-0255",
+      "file": "media/commons-ipa-0255-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Voiceless_alveolo-palatal_sibilant.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Voiceless_alveolo-palatal_sibilant.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Voiceless_alveolo-palatal_fricative.ogg",
+      "author": "Peter Isotalo",
+      "title": "Voiceless alveolo-palatal sibilant",
+      "transcription": "目标 [ɕ]（完整语境见来源说明）",
+      "description": "Recorded by Peter Isotalo.\n\nPronunciation of a voiceless alveolo-palatal fricative,  between two [a]s.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2012-11-29T00:42:42Z",
+      "source_sha1": "db0e8775424140acdaf201ff5553c0288b44c5d0",
+      "sha256": "4e872351dd44088cf42fa8cf7c51dd719d9c98da2bbc9e165ea37c4a40ac076f",
+      "bytes": 26146,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-ipa-0291-01",
+      "phone": "ipa-0291",
+      "file": "media/commons-ipa-0291-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Voiced_alveolo-palatal_sibilant.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/15/Voiced_alveolo-palatal_sibilant.ogg",
+      "acquisition": "https://www.ipachart.com/ogg/Voiced_alveolo-palatal_fricative.ogg",
+      "author": "Peter Isotalo",
+      "title": "Voiced alveolo-palatal sibilant",
+      "transcription": "目标 [ʑ]（完整语境见来源说明）",
+      "description": "Pronunciation of a voiced alveolo-palatal fricative, [ʑ] between two [a]s; [ʑa aʑa] by 44-year-old cis male speaker raised in Stockholm and Moscow.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_timestamp": "2026-03-20T07:27:16Z",
+      "source_sha1": "ab81bd8286426d585689bff63ce674ce4ff7f1fb",
+      "sha256": "4c6abf278b4c25bb9d8ba55a8b32c44eb2c56f3c02bafee5d4df6455cdccc807",
+      "bytes": 29969,
+      "retrieved": "2026-10-21",
+      "changes": "原文件，未裁剪或转码",
+      "review": "符号与原文件说明/许可元数据已核对；未经专家实听审定；不自动加入听辨题库"
+    },
+    {
+      "id": "commons-oe-01",
+      "phone": "ipa-00f8",
+      "file": "media/commons-oe-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Close-mid_front_rounded_vowel.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/53/Close-mid_front_rounded_vowel.ogg",
+      "author": "Denelson83",
+      "transcription": "[ø]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "revision": "862297408",
+      "source_sha1": "6fc5342f0de9e3458d1ee777396c47e5f7d92cba",
+      "sha256": "6f99cbcae61811d5932361e24075c268b06b5d0e580dd0ef2f632a060f2d84d4",
+      "bytes": 13385,
+      "retrieved": "2026-12-01",
+      "changes": "原文件，未裁剪或转码",
+      "review": "来源页标注及原件校验值已核对；未经专家听音审定"
+    },
+    {
+      "id": "commons-lateral-fricative-01",
+      "phone": "ipa-026c",
+      "file": "media/commons-lateral-fricative-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Voiceless_alveolar_lateral_fricative.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Voiceless_alveolar_lateral_fricative.ogg",
+      "author": "tFighterPilot",
+      "transcription": "[ɬa aɬa]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "revision": "1300744053",
+      "source_sha1": "83553af9fb3a06b60e985c9144e691497cf9c69b",
+      "sha256": "fc0582ddab85e4d3386989fff8cccb0c98a1a1804626a85813725a71c924be71",
+      "bytes": 19047,
+      "retrieved": "2026-12-01",
+      "changes": "原文件，未裁剪或转码",
+      "review": "来源页标注及原件校验值已核对；未经专家听音审定"
+    },
+    {
+      "id": "commons-retroflex-fricative-01",
+      "phone": "ipa-0282",
+      "file": "media/commons-retroflex-fricative-01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Voiceless_retroflex_sibilant.ogg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Voiceless_retroflex_sibilant.ogg",
+      "author": "Peter Isotalo",
+      "transcription": "[ʂa aʂa]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "revision": "1090310040",
+      "source_sha1": "8b775fdd4978f26e7432967796470ab5d18867ed",
+      "sha256": "5a9ab67888b10ead50adaf42731b66f661a86feb271b04482a69e22e0e96e603",
+      "bytes": 123097,
+      "retrieved": "2026-12-01",
+      "changes": "原文件，未裁剪或转码",
+      "review": "来源页标注及原件校验值已核对；未经专家听音审定"
+    },
+    {
+      "id": "wang-ba1",
+      "phone": "p",
+      "lessons": [
+        "zh-b"
+      ],
+      "file": "media/cmn-ba1.mp3",
+      "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ba1.mp3",
+      "original": "https://raw.githubusercontent.com/hugolpz/audio-cmn/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ba1.mp3",
+      "author": "Chen Wang 王琛（录音）；Wang Chen、Hugo Lopez、Nicolas Vion（素材集）",
+      "transcription": "八 bā [pɑ˥]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "revision": "f759a0f18f27690742957619e1248ed91e9b3f2c",
+      "sha256": "7130b5cadc1c890e3795fb877749ba3eedaa54efca989ce6c857637fb2378637",
+      "bytes": 8796,
+      "retrieved": "2026-12-01",
+      "changes": "上游 MP3 原样收录",
+      "review": "录音内嵌拼音、说话人和许可已核对；例字对应同音节，IPA 为课程宽式转写"
+    },
+    {
+      "id": "wang-pa1",
+      "phone": "ipa-0070-02b0",
+      "lessons": [
+        "zh-p"
+      ],
+      "file": "media/cmn-pa1.mp3",
+      "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-pa1.mp3",
+      "original": "https://raw.githubusercontent.com/hugolpz/audio-cmn/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-pa1.mp3",
+      "author": "Chen Wang 王琛（录音）；Wang Chen、Hugo Lopez、Nicolas Vion（素材集）",
+      "transcription": "趴 pā [pʰɑ˥]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "revision": "f759a0f18f27690742957619e1248ed91e9b3f2c",
+      "sha256": "021c2544b6e86cd8fd90573cf729afbac63dedf76a9f022369f31b97608ee6e9",
+      "bytes": 8412,
+      "retrieved": "2026-12-01",
+      "changes": "上游 MP3 原样收录",
+      "review": "录音内嵌拼音、说话人和许可已核对；例字对应同音节，IPA 为课程宽式转写"
+    },
+    {
+      "id": "wang-da1",
+      "phone": "ipa-0074",
+      "lessons": [
+        "zh-d"
+      ],
+      "file": "media/cmn-da1.mp3",
+      "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-da1.mp3",
+      "original": "https://raw.githubusercontent.com/hugolpz/audio-cmn/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-da1.mp3",
+      "author": "Chen Wang 王琛（录音）；Wang Chen、Hugo Lopez、Nicolas Vion（素材集）",
+      "transcription": "搭 dā [tɑ˥]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "revision": "f759a0f18f27690742957619e1248ed91e9b3f2c",
+      "sha256": "aa93315239346fa7674294cd3066a673a0f4aec640bf8fab6c83e55f06c42533",
+      "bytes": 8796,
+      "retrieved": "2026-12-01",
+      "changes": "上游 MP3 原样收录",
+      "review": "录音内嵌拼音、说话人和许可已核对；例字对应同音节，IPA 为课程宽式转写"
+    },
+    {
+      "id": "wang-ta1",
+      "phone": "ipa-0074-02b0",
+      "lessons": [
+        "zh-t"
+      ],
+      "file": "media/cmn-ta1.mp3",
+      "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ta1.mp3",
+      "original": "https://raw.githubusercontent.com/hugolpz/audio-cmn/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ta1.mp3",
+      "author": "Chen Wang 王琛（录音）；Wang Chen、Hugo Lopez、Nicolas Vion（素材集）",
+      "transcription": "他 tā [tʰɑ˥]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "revision": "f759a0f18f27690742957619e1248ed91e9b3f2c",
+      "sha256": "e6f740824be02eb03a35ff08ff4973fd3c4ac1cb38ae9511d3566564e9791aab",
+      "bytes": 8412,
+      "retrieved": "2026-12-01",
+      "changes": "上游 MP3 原样收录",
+      "review": "录音内嵌拼音、说话人和许可已核对；例字对应同音节，IPA 为课程宽式转写"
+    },
+    {
+      "id": "wang-ge1",
+      "phone": "ipa-006b",
+      "lessons": [
+        "zh-g"
+      ],
+      "file": "media/cmn-ge1.mp3",
+      "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ge1.mp3",
+      "original": "https://raw.githubusercontent.com/hugolpz/audio-cmn/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ge1.mp3",
+      "author": "Chen Wang 王琛（录音）；Wang Chen、Hugo Lopez、Nicolas Vion（素材集）",
+      "transcription": "哥 gē [kɤ˥]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "revision": "f759a0f18f27690742957619e1248ed91e9b3f2c",
+      "sha256": "1ac5408f6f9cf20447153c50688469a418154f96be75ff6c613c06a847f1e462",
+      "bytes": 8796,
+      "retrieved": "2026-12-01",
+      "changes": "上游 MP3 原样收录",
+      "review": "录音内嵌拼音、说话人和许可已核对；例字对应同音节，IPA 为课程宽式转写"
+    },
+    {
+      "id": "wang-ke1",
+      "phone": "ipa-006b-02b0",
+      "lessons": [
+        "zh-k"
+      ],
+      "file": "media/cmn-ke1.mp3",
+      "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ke1.mp3",
+      "original": "https://raw.githubusercontent.com/hugolpz/audio-cmn/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ke1.mp3",
+      "author": "Chen Wang 王琛（录音）；Wang Chen、Hugo Lopez、Nicolas Vion（素材集）",
+      "transcription": "科 kē [kʰɤ˥]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "revision": "f759a0f18f27690742957619e1248ed91e9b3f2c",
+      "sha256": "046f31a71f5605acc96f80ec050acae0dabf188a4869238d605aef19057ed4b0",
+      "bytes": 9564,
+      "retrieved": "2026-12-01",
+      "changes": "上游 MP3 原样收录",
+      "review": "录音内嵌拼音、说话人和许可已核对；例字对应同音节，IPA 为课程宽式转写"
+    },
+    {
+      "id": "wang-ma1",
+      "phone": "a",
+      "lessons": [
+        "zh-tone1"
+      ],
+      "file": "media/cmn-ma1.mp3",
+      "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ma1.mp3",
+      "original": "https://raw.githubusercontent.com/hugolpz/audio-cmn/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ma1.mp3",
+      "author": "Chen Wang 王琛（录音）；Wang Chen、Hugo Lopez、Nicolas Vion（素材集）",
+      "transcription": "妈 mā [ma˥]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "revision": "f759a0f18f27690742957619e1248ed91e9b3f2c",
+      "sha256": "6a3194446f891fceb224d2a2497c284203566a2859cc7e0ac2fe4060be69ec3f",
+      "bytes": 9180,
+      "retrieved": "2026-12-01",
+      "changes": "上游 MP3 原样收录",
+      "review": "录音内嵌拼音、说话人和许可已核对；例字对应同音节，IPA 为课程宽式转写"
+    },
+    {
+      "id": "wang-ma2",
+      "phone": "a",
+      "lessons": [
+        "zh-tone2"
+      ],
+      "file": "media/cmn-ma2.mp3",
+      "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ma2.mp3",
+      "original": "https://raw.githubusercontent.com/hugolpz/audio-cmn/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ma2.mp3",
+      "author": "Chen Wang 王琛（录音）；Wang Chen、Hugo Lopez、Nicolas Vion（素材集）",
+      "transcription": "麻 má [ma˧˥]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "revision": "f759a0f18f27690742957619e1248ed91e9b3f2c",
+      "sha256": "d5a70e8c3970a93af83d63c64848e387f00f73f0a99f6390fc4b3ed27ee1ad22",
+      "bytes": 8796,
+      "retrieved": "2026-12-01",
+      "changes": "上游 MP3 原样收录",
+      "review": "录音内嵌拼音、说话人和许可已核对；例字对应同音节，IPA 为课程宽式转写"
+    },
+    {
+      "id": "wang-ma3",
+      "phone": "a",
+      "lessons": [
+        "zh-tone3"
+      ],
+      "file": "media/cmn-ma3.mp3",
+      "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ma3.mp3",
+      "original": "https://raw.githubusercontent.com/hugolpz/audio-cmn/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ma3.mp3",
+      "author": "Chen Wang 王琛（录音）；Wang Chen、Hugo Lopez、Nicolas Vion（素材集）",
+      "transcription": "马 mǎ [ma˨˩˦]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "revision": "f759a0f18f27690742957619e1248ed91e9b3f2c",
+      "sha256": "43facf87d5b0c09c132f80dc2ed44f7dfc8821588594a318f962c01f02b65fc9",
+      "bytes": 12060,
+      "retrieved": "2026-12-01",
+      "changes": "上游 MP3 原样收录",
+      "review": "录音内嵌拼音、说话人和许可已核对；例字对应同音节，IPA 为课程宽式转写"
+    },
+    {
+      "id": "wang-ma4",
+      "phone": "a",
+      "lessons": [
+        "zh-tone4"
+      ],
+      "file": "media/cmn-ma4.mp3",
+      "source": "https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ma4.mp3",
+      "original": "https://raw.githubusercontent.com/hugolpz/audio-cmn/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ma4.mp3",
+      "author": "Chen Wang 王琛（录音）；Wang Chen、Hugo Lopez、Nicolas Vion（素材集）",
+      "transcription": "骂 mà [ma˥˩]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "revision": "f759a0f18f27690742957619e1248ed91e9b3f2c",
+      "sha256": "f5bcdc8c05cd3db9b002b51a2455777e1ae73234650e2e478bd36ce0f99be29b",
+      "bytes": 8412,
+      "retrieved": "2026-12-01",
+      "changes": "上游 MP3 原样收录",
+      "review": "录音内嵌拼音、说话人和许可已核对；例字对应同音节，IPA 为课程宽式转写"
+    }
+  ],
+  "inventory": {
+    "source": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html",
+    "updated": "2026-10-21",
+    "scope": "官方基础音标、常见组合及转写标记；常用是项目学习筛选，不是官方频率等级"
+  }
+}

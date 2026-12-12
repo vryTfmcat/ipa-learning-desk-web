@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta name="ipa-web-edition" content="true"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>个人 Unicode 音素机</title><link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./inventory.css"><link rel="stylesheet" href="./segments.css"><link rel="stylesheet" href="./mandarin.css"><link rel="stylesheet" href="./english/style.css"><link rel="stylesheet" href="./ipa-chart.css"><script type="module" src="./app.js"></script></head>
+<body>
+<aside class="sidebar">
+  <a class="brand" href="#learn"><span class="brandmark">ə</span><span>个人 Unicode 音素机<small>IPA 学习与声音练习</small></span></a>
+  <div class="nav-label">学习空间</div>
+  <nav aria-label="主导航">
+    <button data-view="learn" class="active"><span>◈</span> 探索音标 <b>01</b></button>
+    <button data-view="chart"><span>▦</span> 互动音标表</button>
+    <button data-view="compare"><span>⇄</span> 差异对照 <b>02</b></button>
+    <button data-view="practice"><span>◉</span> 听辨练习 <b>03</b></button>
+    <button data-view="vowel-listening"><span>◉</span> 元音听辨</button>
+    <button data-view="chimera"><span>≈</span> Chimera 合成</button>
+    <button data-view="compose"><span>⌘</span> 英语发声 <b>04</b></button>
+  </nav>
+  <div class="sidebar-bottom"><div class="local-dot">此浏览器保存</div><p>参考、模仿、再听一次。<br>用自己的节奏认识声音。</p><button id="export" class="quiet">↓ 导出学习与录音</button><button id="import" class="quiet">↑ 从恢复包合并</button><input id="import-file" type="file" accept=".zip" hidden><small>恢复时合并记录，保留已有内容。</small></div>
+</aside>
+<main>
+  <header><div><span class="eyebrow">PERSONAL PHONETICS LAB</span><h1 id="page-title">从一个声音开始</h1><p id="page-subtitle">看音标，听示范，录下自己的发音。</p></div><span class="version">网页版</span></header>
+  <section id="view-learn" class="view">
+    <div class="learning-modes" role="group" aria-label="学习模式"><button id="mode-ipa" class="active" aria-pressed="true">国际 IPA</button><button id="mode-mandarin" aria-pressed="false">中文 · 普通话</button></div><div id="ipa-inventory"><div class="section-heading"><h2>选择一个音 <small id="inventory-count"></small></h2><div class="segmented"><button data-filter="常用" class="selected">常用</button><button data-filter="全部">完整目录</button></div></div>
+    <div class="inventory-tools"><input id="phone-search" type="search" aria-label="搜索音标" placeholder="搜索音标、名称或特征，如 ʃ / 圆唇 / 送气"><select id="phone-kind-filter" aria-label="音标分类"><option>全部分类</option><option>元音</option><option>辅音</option><option>组合音</option><option>附加符</option><option>超音段</option><option>声调</option><option>非肺部气流</option></select></div>
+    <p class="source-note">下方音标区可滚动。常用是本项目的学习筛选；完整目录另含扩展音与标记，不穷举所有可能组合。</p>
+    <div id="phone-grid" class="phone-grid"></div>
+    </div>
+    <section id="mandarin-mode" hidden>
+      <div class="section-heading"><h2>从普通话认识 IPA <small>31 个入门练习</small></h2></div>
+      <p class="source-note">6 个元音入门 · 21 个声母 · 四声。拼音不是 IPA；例字帮助定位声音，不代表覆盖全部韵母、变调与儿化。</p>
+      <div class="inventory-tools"><input id="mandarin-search" type="search" aria-label="搜索普通话" placeholder="搜索例字、拼音或 IPA，如 鱼 / yu / y"><select id="mandarin-group" aria-label="普通话课程分类"><option>全部课程</option><option>元音入门</option><option>声母</option><option>声调</option></select></div>
+      <div id="mandarin-grid" class="mandarin-grid"></div>
+      <article class="card mandarin-lesson"><div class="card-heading"><h2 id="mandarin-title"></h2><span id="mandarin-group-label" class="pill"></span></div><p id="mandarin-target" class="mandarin-target"></p><p id="mandarin-tip"></p><ul id="mandarin-checks"></ul><p id="mandarin-contrast" class="source-note"></p><div class="controls"><button id="mandarin-speak" class="primary">▶ 听例字（本机合成）</button><button id="mandarin-personal" hidden></button><button id="mandarin-note">将检查项加入备注草稿</button></div><p id="mandarin-audio-note" class="source-note">使用 Windows 已安装的普通话音色合成，仅供辅助试听，不是规范真人录音，不作评分依据。下方参考示范卡会标明录音的具体内容和来源。</p><details><summary>课程依据与素材范围</summary><p>中文说明为 AI 整理的宽式学习摘要，尚未专家审订。不同教材的细式转写可能不同。未打包受限的教学网站/论文音频；课程参考链接可自行打开。</p><div id="mandarin-sources" class="resource-links"></div></details></article>
+    </section>
+    <div class="workspace">
+      <article class="phone-detail card"><div class="detail-top"><span class="eyebrow">当前音标</span><span id="phone-kind" class="pill"></span></div><div id="big-ipa" class="big-ipa">i</div><h2 id="phone-name"></h2><div id="features" class="tags"></div><p id="tip" class="tip"></p><div class="source-note">中文说明为本项目学习摘要，尚未作专家审订。手册版本与页码待补。</div><div id="codepoints" class="source-note"></div><button id="copy-phone" class="quiet">复制音标</button><div class="resource-links"><a href="https://www.seeingspeech.ac.uk/ipa-charts/" target="_blank" rel="noreferrer">看发音动作 ↗</a><a href="https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html" target="_blank" rel="noreferrer">官方音标表 ↗</a></div></article>
+      <div class="listening-stack">
+        <div class="card segment-display"><div class="segment-display-bar"><h2>音频视图</h2><div class="segmented" role="group" aria-label="示范与本人音频视图" aria-describedby="segment-view-note"><button type="button" class="selected" data-segment-view="waveform" aria-pressed="true" aria-controls="reference-wave record-wave">波形</button><button type="button" data-segment-view="spectrogram" aria-pressed="false" aria-controls="reference-wave record-wave">声谱图</button></div></div><p id="segment-view-note" class="muted">声谱图纵轴为频率（kHz），仅供声学观察，不用于发音评分。</p></div>
+        <article class="card sample-card"><div class="card-heading"><h2><span class="number">01</span> 参考示范</h2><span id="sample-badge" class="pill"></span></div><p id="sample-description"></p><canvas id="reference-wave" height="72" aria-label="参考声音波形"></canvas><div class="controls"><button id="play-reference" class="primary">▶ 听示范</button><button id="loop-reference" aria-pressed="false">↻ 循环</button><button id="play-synth" class="quiet">机械合成</button><button id="try-chimera" type="button">用 Chimera 试音</button></div><details><summary>来源、许可与核对状态</summary><div id="source-detail" class="source-detail"></div></details></article>
+        <article class="card recording-card"><div class="card-heading"><h2><span class="number">02</span> 我的录音</h2><span id="record-status" class="pill">等待录音</span></div><p class="muted">听完后模仿，再与参考交替回听。每次录音单独保留。</p><canvas id="record-wave" height="72" aria-label="本人录音波形"></canvas><p id="record-wave-info" class="muted" role="status">停止录音后显示整段波形。</p><div class="controls"><button id="record" class="record-button">● 开始录音</button><button id="play-recording" disabled>▶ 听自己</button><button id="play-ab" disabled>⇄ 示范 → 自己</button></div><div id="unsaved" hidden class="unsaved"><span>新录音尚未保存</span><button id="save-recording" class="primary">保存这次录音</button></div><label class="field-label" for="record-select">已保存的练习</label><select id="record-select"><option value="">还没有录音</option></select><label class="field-label" for="note">我的观察 / 待确认</label><textarea id="note" rows="2" maxlength="2000" placeholder="例如：唇形能保持，听起来还不太确定。"></textarea><button id="save-note" class="quiet" disabled>保存备注</button></article>
+      </div>
+    </div>
+  </section>
+  <section id="view-chart" class="view ipa-chart" hidden>
+    <div class="ipa-chart-links" aria-label="跳转到音标分区">
+      <button type="button" data-chart-section="#chart-pulmonic">肺部辅音</button>
+      <button type="button" data-chart-section="#chart-vowels">元音</button>
+      <button type="button" data-chart-section="#chart-nonpulmonic">非肺部辅音</button>
+      <button type="button" data-chart-section="#chart-other">其他符号</button>
+      <button type="button" data-chart-section="#chart-diacritics">附加符号</button>
+      <button type="button" data-chart-section="#chart-prosody">超音段</button>
+      <button type="button" data-chart-section="#chart-tones">声调</button>
+    </div>
+    <div class="ipa-chart-legend">
+      <span data-mode="chimera">Chimera 合成</span>
+      <span data-mode="pitch">调型示意</span>
+      <span data-mode="unavailable">仅说明</span>
+      <small id="chart-engine-note" role="status">正在检查本机合成引擎…</small>
+    </div>
+    <article class="card ipa-chart-inspector" id="chart-detail" hidden>
+      <div class="ipa-chart-inspector-main">
+        <span id="chart-active-symbol" class="ipa-chart-glyph"></span>
+        <div>
+          <div class="ipa-chart-inspector-label"><strong id="chart-active-name"></strong><span id="chart-active-mode" class="ipa-chart-chip"></span></div>
+          <p id="chart-active-example"></p>
+        </div>
+        <button id="chart-replay" type="button">↻ 重听</button>
+      </div>
+      <p id="chart-play-status" role="status"></p>
+      <details><summary>音标说明</summary><p id="chart-active-tip"></p></details>
+    </article>
+    <section class="card ipa-chart-section" id="chart-pulmonic">
+      <h2>辅音 · 肺部气流</h2>
+      <div class="ipa-chart-scroll" tabindex="0" role="region" aria-label="肺部气流辅音表">
+        <table>
+          <thead><tr><th scope="col">发音方式</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="ipa-chart-note">同一格成对时，左为清音，右为浊音。灰格表示不大可能实现的发音组合。</p>
+    </section>
+    <section class="card ipa-chart-section" id="chart-vowels">
+      <h2>元音 · 舌位图</h2>
+      <div class="ipa-chart-vowel-map" id="chart-vowel-map">
+        <canvas width="760" height="340" aria-hidden="true"></canvas>
+        <div class="ipa-chart-vowel-axis"><span>前</span><span>央</span><span>后</span></div>
+        <div class="ipa-chart-vowel-height"><span>高</span><span>半高</span><span>半低</span><span>低</span></div>
+      </div>
+      <p class="ipa-chart-note">成对元音中，左为不圆唇，右为圆唇。</p>
+    </section>
+    <div id="chart-sections"></div>
+    <p class="ipa-chart-note">分类与布局据国际语音学会 <a href="https://www.internationalphoneticassociation.org/content/ipa-chart-archive" target="_blank" rel="noreferrer">2018／2020 IPA 表</a>改编，图表采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>。声调示意以音高走势呈现。</p>
+  </section>
+  <section id="view-compare" class="view" hidden><div class="intro-banner"><span class="eyebrow">LISTEN SIDE BY SIDE</span><h2>两段连着听，留意发音差别。</h2><label>对照组 <select id="compare-pair"></select></label><p id="compare-description"></p></div><div class="compare-grid" id="compare-grid"></div><div class="card compare-footer"><div><h3>让两种声音连续出现</h3><p class="muted">录音的说话人和语境见各自的标注。</p></div><button id="compare-ab" class="primary">▶ [i] → [y]</button><button id="compare-ba">▶ [y] → [i]</button><button id="go-record">去录音模仿 →</button></div></section>
+  <section id="view-vowel-listening" class="view" hidden>
+    <article class="card ipa-chart-section vowel-listen">
+      <div class="vowel-listen-top">
+        <label for="vowel-listen-bank">题库 <select id="vowel-listen-bank"></select></label>
+        <span id="vowel-listen-progress" aria-live="polite"></span>
+      </div>
+      <p class="muted" id="vowel-listen-note"></p>
+      <div class="vowel-listen-actions">
+        <button type="button" id="vowel-listen-play" disabled>播放题目</button>
+        <label for="vowel-listen-speed">速度 <select id="vowel-listen-speed"><option value="1">正常</option><option value="0.8">慢速 · 0.8×</option></select></label>
+        <button type="button" id="vowel-listen-next" disabled>下一题</button>
+      </div>
+      <p id="vowel-listen-answer" aria-live="polite">正在加载题库…</p>
+      <div id="vowel-listen-reference" hidden>
+        <button type="button" id="vowel-listen-isolated">单独听元音示例</button>
+        <a id="vowel-listen-isolated-source" target="_blank" rel="noreferrer"></a>
+      </div>
+      <div class="ipa-chart-vowel-map" id="vowel-listen-map" role="group" aria-label="元音舌位图">
+        <canvas width="760" height="340" aria-hidden="true"></canvas>
+        <div class="ipa-chart-vowel-axis" aria-hidden="true"><span>前</span><span>央</span><span>后</span></div>
+        <div class="ipa-chart-vowel-height" aria-hidden="true"><span>高</span><span>半高</span><span>半低</span><span>低</span></div>
+      </div>
+      <div id="vowel-listen-groups"></div>
+    </article>
+  </section>
+  <section id="view-practice" class="view" hidden><div class="practice-layout"><article class="card quiz-card"><span class="eyebrow">LISTEN · CHOOSE · REVEAL</span><h2>你听到的是哪个音？</h2><label class="field-label" for="quiz-mode">练习范围</label><select id="quiz-mode"><option value="all">混合练习</option></select><p class="muted" id="quiz-instructions">先播放，再选择。</p><div class="quiz-orb" aria-hidden="true">?</div><button id="quiz-play" class="primary" disabled>▶ 播放题目</button><div class="answer-buttons" id="quiz-options"></div><div id="quiz-result" role="status"></div><button id="quiz-next">换一题 →</button></article><aside class="card stats-card"><span class="eyebrow">YOUR PRACTICE</span><h2>这段时间的练习</h2><div id="stats-number" class="stats-number">0<span>次作答</span></div><p id="stats-detail"></p><div class="divider"></div><p>练习记录反映你对题库中这些录音的辨认。</p><div id="attempt-list"></div></aside></div></section>
+  <section id="view-chimera" class="view" hidden>
+    <article class="card chimera-card">
+      <form id="chimera-form">
+        <label class="field-label" for="chimera-ipa">IPA 序列</label>
+        <textarea id="chimera-ipa" rows="2" maxlength="96" required aria-describedby="chimera-help">i / æ / u</textarea>
+        <p id="chimera-help" class="muted">用 / 分隔多段。辅音可放在两个元音之间试听。</p>
+        <div class="controls" aria-label="示例输入">
+          <button type="button" data-chimera-example="i / æ / u">元音 i · æ · u</button>
+          <button type="button" data-chimera-example="o / ø">圆唇 o · ø</button>
+          <button type="button" data-chimera-example="aɕa / aʂa">擦音 ɕ · ʂ</button>
+          <button type="button" data-chimera-example="ala / aɬa">舌侧 l · ɬ</button>
+        </div>
+        <label class="field-label" for="chimera-voice">发声预设</label>
+        <select id="chimera-voice">
+          <option value="male">成人男声</option>
+          <option value="female">成人女声</option>
+          <option value="child">儿童声</option>
+        </select>
+        <div class="controls chimera-actions">
+          <button class="primary" id="chimera-render" disabled>生成并试听</button>
+          <button type="button" id="chimera-replay" hidden>重听合成</button>
+          <a id="chimera-download" download="chimera-ipa.wav" hidden>下载 WAV</a>
+          <button type="button" id="chimera-reference" hidden>听对应真人参考</button>
+        </div>
+      </form>
+      <p id="chimera-status" role="status" class="muted"></p>
+      <p id="chimera-warnings" role="status" hidden></p>
+      <div id="chimera-marks" hidden>
+        <h3>合成音段与起点（秒）</h3>
+        <p></p>
+      </div>
+    </article>
+  </section>
+  <section id="view-compose" class="view english" hidden>
+    <div class="learning-modes" role="group" aria-label="英语发声模式">
+      <button data-english-mode="phoneme" aria-pressed="true" class="active">音素键盘</button>
+      <button data-english-mode="practice" aria-pressed="false">拼写练习</button>
+      <button data-english-mode="free" aria-pressed="false">自由输入</button>
+    </div>
+    <article class="card english-sound">
+      <div class="controls">
+        <label>音量 <input id="english-volume" type="range" min="0" max="1" step="0.05"></label>
+        <label>语速 <input id="english-rate" type="range" min="80" max="250" step="5"><output id="english-rate-value"></output></label>
+        <button id="english-mute" aria-pressed="false">静音</button>
+        <button id="english-replay" disabled>重播</button>
+      </div>
+      <p class="source-note">本区使用美式英语本机合成。示范录音和普通话课程可从「探索音标」打开。</p>
+      <p id="engine-status" class="muted" role="status"></p>
+    </article>
+
+    <article class="card" data-english-panel="phoneme">
+      <div id="english-keyboard" tabindex="0" aria-label="音素键盘输入区域">
+        <h2>拼一串音素</h2>
+        <div id="buffer" class="ipa-buffer" aria-live="polite">选择下方音素</div>
+        <p id="english-matches" class="muted"></p>
+        <p class="source-note">可点击或使用实体键盘。空格添加边界，退格删除，Esc 清空，Enter 合成。</p>
+      </div>
+      <div class="controls">
+        <button id="compose-play" class="primary">▶ 合成整串</button>
+        <button id="compose-back">退一个</button>
+        <button id="compose-clear">清空</button>
+        <button id="compose-copy">复制 IPA</button>
+      </div>
+      <div id="legacy-grid" class="english-groups"></div>
+    </article>
+
+    <article class="card" data-english-panel="practice" hidden>
+      <div class="card-heading">
+        <h2>听见你正在拼的单词</h2>
+        <label>词库 <select id="english-category"><option>全部</option><option>界面英语</option><option>编程英语</option></select></label>
+      </div>
+      <p class="muted"><span id="english-lesson-category"></span> · <span id="english-lesson-count"></span></p>
+      <h3 id="english-meaning"></h3>
+      <div id="english-word" class="english-word" aria-live="polite"></div>
+      <label class="field-label" for="english-key-input">输入拼写</label>
+      <input id="english-key-input" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="english-spelling-hint">
+      <p id="english-spelling-hint" class="muted"></p>
+      <div id="english-lesson-result" hidden>
+        <p id="english-lesson-ipa" class="ipa"></p>
+        <p id="english-segments"></p>
+        <p id="english-example"></p>
+      </div>
+      <div class="controls">
+        <button id="english-answer">显示答案</button>
+        <button id="english-previous">上一个</button>
+        <button id="english-repeat">重复练习</button>
+        <button id="english-next" class="primary">下一个</button>
+      </div>
+      <div class="english-progress">
+        <p id="english-stats"></p>
+        <div class="controls">
+          <button id="english-export">导出拼写记录</button>
+          <button id="english-import">导入拼写记录</button>
+          <button id="english-reset">清空拼写记录</button>
+          <input id="english-import-file" type="file" accept=".json,application/json" hidden>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-english-panel="free" hidden>
+      <h2>查询美式 IPA</h2>
+      <form id="english-free-form">
+        <label class="field-label" for="english-free-input">英文单词或短句</label>
+        <div class="controls">
+          <input id="english-free-input" type="text" maxlength="256" autocomplete="off" spellcheck="false" placeholder="例如 permission denied" required>
+          <button class="primary" type="submit">分析并朗读</button>
+        </div>
+      </form>
+      <dl id="english-free-result" hidden aria-live="polite">
+        <dt>IPA</dt><dd id="english-free-ipa" class="ipa"></dd>
+        <dt>eSpeak 音素</dt><dd><code id="english-free-espeak"></code></dd>
+      </dl>
+    </article>
+  </section>
+  <footer><span id="playing">声音已就绪</span><button id="stop-all">■ 停止播放</button><span id="inventory-summary">正在载入音标目录…</span></footer>
+</main><div id="toast" role="status" aria-live="polite" hidden></div>
+</body></html>

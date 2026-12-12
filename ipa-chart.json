@@ -1,0 +1,1486 @@
+{
+  "places": [
+    "双唇",
+    "唇齿",
+    "齿",
+    "齿龈",
+    "龈后",
+    "卷舌",
+    "硬腭",
+    "软腭",
+    "小舌",
+    "咽",
+    "声门"
+  ],
+  "pulmonic": [
+    [
+      "塞音",
+      [
+        {
+          "symbols": [
+            "p",
+            "b"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "t",
+            "d"
+          ],
+          "span": 3,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "ʈ",
+            "ɖ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "c",
+            "ɟ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "k",
+            "ɡ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "q",
+            "ɢ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": false,
+          "half": true
+        },
+        {
+          "symbols": [
+            "ʔ",
+            "-"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": true
+        }
+      ]
+    ],
+    [
+      "鼻音",
+      [
+        {
+          "symbols": [
+            "-",
+            "m"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "-",
+            "ɱ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "-",
+            "n"
+          ],
+          "span": 3,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "-",
+            "ɳ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "-",
+            "ɲ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "-",
+            "ŋ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "-",
+            "ɴ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": true,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": true,
+          "half": false
+        }
+      ]
+    ],
+    [
+      "颤音",
+      [
+        {
+          "symbols": [
+            "-",
+            "ʙ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "-",
+            "r"
+          ],
+          "span": 3,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": true,
+          "half": false
+        },
+        {
+          "symbols": [
+            "-",
+            "ʀ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": true,
+          "half": false
+        }
+      ]
+    ],
+    [
+      "闪音或拍音",
+      [
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "-",
+            "ⱱ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "-",
+            "ɾ"
+          ],
+          "span": 3,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "-",
+            "ɽ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": true,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": true,
+          "half": false
+        }
+      ]
+    ],
+    [
+      "擦音",
+      [
+        {
+          "symbols": [
+            "ɸ",
+            "β"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "f",
+            "v"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "θ",
+            "ð"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "s",
+            "z"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "ʃ",
+            "ʒ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "ʂ",
+            "ʐ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "ç",
+            "ʝ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "x",
+            "ɣ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "χ",
+            "ʁ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "ħ",
+            "ʕ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "h",
+            "ɦ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        }
+      ]
+    ],
+    [
+      "边擦音",
+      [
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": true,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": true,
+          "half": false
+        },
+        {
+          "symbols": [
+            "ɬ",
+            "ɮ"
+          ],
+          "span": 3,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": true,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": true,
+          "half": false
+        }
+      ]
+    ],
+    [
+      "近音",
+      [
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "-",
+            "ʋ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "-",
+            "ɹ"
+          ],
+          "span": 3,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "-",
+            "ɻ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "-",
+            "j"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "-",
+            "ɰ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": true,
+          "half": false
+        }
+      ]
+    ],
+    [
+      "边近音",
+      [
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": true,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": true,
+          "half": false
+        },
+        {
+          "symbols": [
+            "-",
+            "l"
+          ],
+          "span": 3,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "-",
+            "ɭ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "-",
+            "ʎ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [
+            "-",
+            "ʟ"
+          ],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": false,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": true,
+          "half": false
+        },
+        {
+          "symbols": [],
+          "span": 1,
+          "blocked": true,
+          "half": false
+        }
+      ]
+    ]
+  ],
+  "vowels": [
+    [
+      15,
+      14,
+      "i y"
+    ],
+    [
+      48,
+      14,
+      "ɨ ʉ"
+    ],
+    [
+      86,
+      14,
+      "ɯ u"
+    ],
+    [
+      28,
+      27,
+      "ɪ ʏ"
+    ],
+    [
+      74,
+      27,
+      "ʊ"
+    ],
+    [
+      27,
+      38,
+      "e ø"
+    ],
+    [
+      54,
+      38,
+      "ɘ ɵ"
+    ],
+    [
+      86,
+      38,
+      "ɤ o"
+    ],
+    [
+      58,
+      50,
+      "ə"
+    ],
+    [
+      39,
+      62,
+      "ɛ œ"
+    ],
+    [
+      62,
+      62,
+      "ɜ ɞ"
+    ],
+    [
+      86,
+      62,
+      "ʌ ɔ"
+    ],
+    [
+      44,
+      75,
+      "æ"
+    ],
+    [
+      66,
+      75,
+      "ɐ"
+    ],
+    [
+      51,
+      86,
+      "a ɶ"
+    ],
+    [
+      86,
+      86,
+      "ɑ ɒ"
+    ]
+  ],
+  "groups": [
+    {
+      "id": "chart-nonpulmonic",
+      "title": "辅音 · 非肺部气流",
+      "groups": [
+        [
+          "搭嘴音",
+          "ʘ ǀ ǃ ǂ ǁ"
+        ],
+        [
+          "浊内爆音",
+          "ɓ ɗ ʄ ɠ ʛ"
+        ],
+        [
+          "挤喉音示例",
+          "ʼ pʼ tʼ kʼ sʼ"
+        ]
+      ]
+    },
+    {
+      "id": "chart-other",
+      "title": "其他符号",
+      "groups": [
+        [
+          "其他辅音",
+          "ʍ w ɥ ʜ ʢ ʡ ɕ ʑ ɺ ɧ"
+        ],
+        [
+          "连结写法示例",
+          "t͡s k͡p"
+        ]
+      ]
+    },
+    {
+      "id": "chart-diacritics",
+      "title": "附加符号",
+      "groups": [
+        [
+          "附加在基础音标上",
+          "◌̥ ◌̬ ʰ ◌̹ ◌̜ ◌̟ ◌̠ ◌̈ ◌̽ ◌̩ ◌̯ ◌̤ ◌̰ ◌̼ ʷ ʲ ˠ ˤ ◌̴ ◌̝ ◌̞ ◌̘ ◌̙ ◌̪ ◌̺ ◌̻ ◌̃ ⁿ ˡ ◌̚ ˞"
+        ]
+      ]
+    },
+    {
+      "id": "chart-prosody",
+      "title": "超音段符号",
+      "groups": [
+        [
+          "重音、音长和边界",
+          "ˈ ˌ ː ˑ ◌̆ | ‖ . ◌‿◌"
+        ]
+      ]
+    },
+    {
+      "id": "chart-tones",
+      "title": "声调与词重调",
+      "groups": [
+        [
+          "平调",
+          "˥ ˦ ˧ ˨ ˩ ꜜ ꜛ"
+        ],
+        [
+          "曲折调与整体走向",
+          "˩˥ ˥˩ ˧˥ ˩˧ ˧˦˨ ↗ ↘"
+        ]
+      ]
+    }
+  ],
+  "entries": {
+    "p": {
+      "phone": "p",
+      "synthesis": "apa"
+    },
+    "b": {
+      "phone": "b",
+      "synthesis": "aba"
+    },
+    "t": {
+      "phone": "ipa-0074",
+      "synthesis": "ata"
+    },
+    "d": {
+      "phone": "ipa-0064",
+      "synthesis": "ada"
+    },
+    "ʈ": {
+      "phone": "ipa-0288",
+      "synthesis": "aʈa"
+    },
+    "ɖ": {
+      "phone": "ipa-0256",
+      "synthesis": "aɖa"
+    },
+    "c": {
+      "phone": "ipa-0063",
+      "synthesis": "aca"
+    },
+    "ɟ": {
+      "phone": "ipa-025f",
+      "synthesis": "aɟa"
+    },
+    "k": {
+      "phone": "ipa-006b",
+      "synthesis": "aka"
+    },
+    "ɡ": {
+      "phone": "ipa-0261",
+      "synthesis": "aɡa"
+    },
+    "q": {
+      "phone": "ipa-0071",
+      "synthesis": "aqa"
+    },
+    "ɢ": {
+      "phone": "ipa-0262",
+      "synthesis": "aɢa"
+    },
+    "ʔ": {
+      "phone": "ipa-0294",
+      "synthesis": "aʔa"
+    },
+    "m": {
+      "phone": "ipa-006d",
+      "synthesis": "ama"
+    },
+    "ɱ": {
+      "phone": "ipa-0271",
+      "synthesis": "aɱa"
+    },
+    "n": {
+      "phone": "ipa-006e",
+      "synthesis": "ana"
+    },
+    "ɳ": {
+      "phone": "ipa-0273",
+      "synthesis": "aɳa"
+    },
+    "ɲ": {
+      "phone": "ipa-0272",
+      "synthesis": "aɲa"
+    },
+    "ŋ": {
+      "phone": "ipa-014b",
+      "synthesis": "aŋa"
+    },
+    "ɴ": {
+      "phone": "ipa-0274",
+      "synthesis": "aɴa"
+    },
+    "ʙ": {
+      "phone": "ipa-0299",
+      "synthesis": "aʙa"
+    },
+    "r": {
+      "phone": "ipa-0072",
+      "synthesis": "ara"
+    },
+    "ʀ": {
+      "phone": "ipa-0280",
+      "synthesis": "aʀa"
+    },
+    "ⱱ": {
+      "phone": "ipa-2c71"
+    },
+    "ɾ": {
+      "phone": "ipa-027e",
+      "synthesis": "aɾa"
+    },
+    "ɽ": {
+      "phone": "ipa-027d",
+      "synthesis": "aɽa"
+    },
+    "ɸ": {
+      "phone": "ipa-0278",
+      "synthesis": "aɸa"
+    },
+    "β": {
+      "phone": "ipa-03b2",
+      "synthesis": "aβa"
+    },
+    "f": {
+      "phone": "ipa-0066",
+      "synthesis": "afa"
+    },
+    "v": {
+      "phone": "ipa-0076",
+      "synthesis": "ava"
+    },
+    "θ": {
+      "phone": "ipa-03b8",
+      "synthesis": "aθa"
+    },
+    "ð": {
+      "phone": "ipa-00f0",
+      "synthesis": "aða"
+    },
+    "s": {
+      "phone": "s",
+      "synthesis": "asa"
+    },
+    "z": {
+      "phone": "ipa-007a",
+      "synthesis": "aza"
+    },
+    "ʃ": {
+      "phone": "sh",
+      "synthesis": "aʃa"
+    },
+    "ʒ": {
+      "phone": "ipa-0292",
+      "synthesis": "aʒa"
+    },
+    "ʂ": {
+      "phone": "ipa-0282",
+      "synthesis": "aʂa"
+    },
+    "ʐ": {
+      "phone": "ipa-0290",
+      "synthesis": "aʐa"
+    },
+    "ç": {
+      "phone": "ipa-00e7",
+      "synthesis": "aça"
+    },
+    "ʝ": {
+      "phone": "ipa-029d",
+      "synthesis": "aʝa"
+    },
+    "x": {
+      "phone": "ipa-0078",
+      "synthesis": "axa"
+    },
+    "ɣ": {
+      "phone": "ipa-0263",
+      "synthesis": "aɣa"
+    },
+    "χ": {
+      "phone": "ipa-03c7",
+      "synthesis": "aχa"
+    },
+    "ʁ": {
+      "phone": "ipa-0281",
+      "synthesis": "aʁa"
+    },
+    "ħ": {
+      "phone": "ipa-0127",
+      "synthesis": "aħa"
+    },
+    "ʕ": {
+      "phone": "ipa-0295",
+      "synthesis": "aʕa"
+    },
+    "h": {
+      "phone": "ipa-0068",
+      "synthesis": "aha"
+    },
+    "ɦ": {
+      "phone": "ipa-0266",
+      "synthesis": "aɦa"
+    },
+    "ɬ": {
+      "phone": "ipa-026c",
+      "synthesis": "aɬa"
+    },
+    "ɮ": {
+      "phone": "ipa-026e",
+      "synthesis": "aɮa"
+    },
+    "ʋ": {
+      "phone": "ipa-028b",
+      "synthesis": "aʋa"
+    },
+    "ɹ": {
+      "phone": "ipa-0279",
+      "synthesis": "aɹa"
+    },
+    "ɻ": {
+      "phone": "ipa-027b",
+      "synthesis": "aɻa"
+    },
+    "j": {
+      "phone": "ipa-006a",
+      "synthesis": "aja"
+    },
+    "ɰ": {
+      "phone": "ipa-0270",
+      "synthesis": "aɰa"
+    },
+    "l": {
+      "phone": "ipa-006c",
+      "synthesis": "ala"
+    },
+    "ɭ": {
+      "phone": "ipa-026d",
+      "synthesis": "aɭa"
+    },
+    "ʎ": {
+      "phone": "ipa-028e",
+      "synthesis": "aʎa"
+    },
+    "ʟ": {
+      "phone": "ipa-029f"
+    },
+    "i": {
+      "phone": "i",
+      "synthesis": "i"
+    },
+    "y": {
+      "phone": "y",
+      "synthesis": "y"
+    },
+    "ɨ": {
+      "phone": "ipa-0268",
+      "synthesis": "ɨ"
+    },
+    "ʉ": {
+      "phone": "ipa-0289"
+    },
+    "ɯ": {
+      "phone": "ipa-026f",
+      "synthesis": "ɯ"
+    },
+    "u": {
+      "phone": "u",
+      "synthesis": "u"
+    },
+    "ɪ": {
+      "phone": "ipa-026a",
+      "synthesis": "ɪ"
+    },
+    "ʏ": {
+      "phone": "ipa-028f"
+    },
+    "ʊ": {
+      "phone": "ipa-028a",
+      "synthesis": "ʊ"
+    },
+    "e": {
+      "phone": "ipa-0065",
+      "synthesis": "e"
+    },
+    "ø": {
+      "phone": "ipa-00f8",
+      "synthesis": "ø"
+    },
+    "ɘ": {
+      "phone": "ipa-0258"
+    },
+    "ɵ": {
+      "phone": "ipa-0275"
+    },
+    "ɤ": {
+      "phone": "ipa-0264",
+      "synthesis": "ɤ"
+    },
+    "o": {
+      "phone": "ipa-006f",
+      "synthesis": "o"
+    },
+    "ə": {
+      "phone": "ipa-0259",
+      "synthesis": "ə"
+    },
+    "ɛ": {
+      "phone": "ipa-025b",
+      "synthesis": "ɛ"
+    },
+    "œ": {
+      "phone": "ipa-0153",
+      "synthesis": "œ"
+    },
+    "ɜ": {
+      "phone": "ipa-025c"
+    },
+    "ɞ": {
+      "phone": "ipa-025e"
+    },
+    "ʌ": {
+      "phone": "ipa-028c",
+      "synthesis": "ʌ"
+    },
+    "ɔ": {
+      "phone": "ipa-0254",
+      "synthesis": "ɔ"
+    },
+    "æ": {
+      "phone": "ipa-00e6",
+      "synthesis": "æ"
+    },
+    "ɐ": {
+      "phone": "ipa-0250",
+      "synthesis": "ɐ"
+    },
+    "a": {
+      "phone": "a",
+      "synthesis": "a"
+    },
+    "ɶ": {
+      "phone": "ipa-0276"
+    },
+    "ɑ": {
+      "phone": "ipa-0251",
+      "synthesis": "ɑ"
+    },
+    "ɒ": {
+      "phone": "ipa-0252",
+      "synthesis": "ɒ"
+    },
+    "ʘ": {
+      "phone": "ipa-0298"
+    },
+    "ǀ": {
+      "phone": "ipa-01c0"
+    },
+    "ǃ": {
+      "phone": "ipa-01c3"
+    },
+    "ǂ": {
+      "phone": "ipa-01c2"
+    },
+    "ǁ": {
+      "phone": "ipa-01c1"
+    },
+    "ɓ": {
+      "phone": "ipa-0253"
+    },
+    "ɗ": {
+      "phone": "ipa-0257"
+    },
+    "ʄ": {
+      "phone": "ipa-0284"
+    },
+    "ɠ": {
+      "phone": "ipa-0260"
+    },
+    "ʛ": {
+      "phone": "ipa-029b"
+    },
+    "ʼ": {
+      "name": "挤喉标记",
+      "example": "pʼ",
+      "tip": "与基础辅音连写，表示挤喉发音。"
+    },
+    "pʼ": {
+      "phone": "ipa-0070-02bc"
+    },
+    "tʼ": {
+      "phone": "ipa-0074-02bc"
+    },
+    "kʼ": {
+      "phone": "ipa-006b-02bc"
+    },
+    "sʼ": {
+      "phone": "ipa-0073-02bc"
+    },
+    "ʍ": {
+      "phone": "ipa-028d"
+    },
+    "w": {
+      "phone": "ipa-0077",
+      "synthesis": "awa"
+    },
+    "ɥ": {
+      "phone": "ipa-0265",
+      "synthesis": "aɥa"
+    },
+    "ʜ": {
+      "phone": "ipa-029c"
+    },
+    "ʢ": {
+      "phone": "ipa-02a2"
+    },
+    "ʡ": {
+      "phone": "ipa-02a1"
+    },
+    "ɕ": {
+      "phone": "ipa-0255",
+      "synthesis": "aɕa"
+    },
+    "ʑ": {
+      "phone": "ipa-0291",
+      "synthesis": "aʑa"
+    },
+    "ɺ": {
+      "phone": "ipa-027a"
+    },
+    "ɧ": {
+      "phone": "ipa-0267"
+    },
+    "t͡s": {
+      "phone": "ipa-0074-0361-0073",
+      "synthesis": "at͡sa"
+    },
+    "k͡p": {
+      "name": "清唇软腭双重调音塞音",
+      "example": "k͡p",
+      "tip": "同时形成软腭和双唇的闭塞，连结号也可写在下方。"
+    },
+    "◌̥": {
+      "phone": "ipa-25cc-0325",
+      "example": "n̥"
+    },
+    "◌̬": {
+      "phone": "ipa-25cc-032c",
+      "example": "s̬"
+    },
+    "ʰ": {
+      "phone": "ipa-02b0",
+      "example": "pʰ",
+      "synthesis": "ap˭a / apʰa"
+    },
+    "◌̹": {
+      "phone": "ipa-25cc-0339",
+      "example": "ɔ̹"
+    },
+    "◌̜": {
+      "phone": "ipa-25cc-031c",
+      "example": "ɔ̜"
+    },
+    "◌̟": {
+      "phone": "ipa-25cc-031f",
+      "example": "u̟"
+    },
+    "◌̠": {
+      "phone": "ipa-25cc-0320",
+      "example": "i̠"
+    },
+    "◌̈": {
+      "phone": "ipa-25cc-0308",
+      "example": "ë"
+    },
+    "◌̽": {
+      "phone": "ipa-25cc-033d",
+      "example": "e̽"
+    },
+    "◌̩": {
+      "phone": "ipa-25cc-0329",
+      "example": "n̩"
+    },
+    "◌̯": {
+      "phone": "ipa-25cc-032f",
+      "example": "i̯"
+    },
+    "◌̤": {
+      "phone": "ipa-25cc-0324",
+      "example": "b̤",
+      "synthesis": "a / a̤"
+    },
+    "◌̰": {
+      "phone": "ipa-25cc-0330",
+      "example": "a̰"
+    },
+    "◌̼": {
+      "phone": "ipa-25cc-033c",
+      "example": "t̼"
+    },
+    "ʷ": {
+      "phone": "ipa-02b7",
+      "example": "kʷ"
+    },
+    "ʲ": {
+      "phone": "ipa-02b2",
+      "example": "tʲ",
+      "synthesis": "ata / atʲa"
+    },
+    "ˠ": {
+      "phone": "ipa-02e0",
+      "example": "lˠ"
+    },
+    "ˤ": {
+      "phone": "ipa-02e4",
+      "example": "tˤ"
+    },
+    "◌̴": {
+      "phone": "ipa-25cc-0334",
+      "example": "l̴"
+    },
+    "◌̝": {
+      "phone": "ipa-25cc-031d",
+      "example": "e̝"
+    },
+    "◌̞": {
+      "phone": "ipa-25cc-031e",
+      "example": "e̞"
+    },
+    "◌̘": {
+      "phone": "ipa-25cc-0318",
+      "example": "e̘"
+    },
+    "◌̙": {
+      "phone": "ipa-25cc-0319",
+      "example": "e̙"
+    },
+    "◌̪": {
+      "phone": "ipa-25cc-032a",
+      "example": "t̪"
+    },
+    "◌̺": {
+      "phone": "ipa-25cc-033a",
+      "example": "s̺"
+    },
+    "◌̻": {
+      "phone": "ipa-25cc-033b",
+      "example": "s̻"
+    },
+    "◌̃": {
+      "phone": "ipa-25cc-0303",
+      "example": "ã",
+      "synthesis": "a / ã"
+    },
+    "ⁿ": {
+      "phone": "ipa-207f",
+      "example": "dⁿ"
+    },
+    "ˡ": {
+      "phone": "ipa-02e1",
+      "example": "dˡ"
+    },
+    "◌̚": {
+      "phone": "ipa-25cc-031a",
+      "example": "t̚"
+    },
+    "˞": {
+      "phone": "ipa-02de",
+      "example": "ə˞"
+    },
+    "ˈ": {
+      "phone": "ipa-02c8",
+      "example": "ˈkæt",
+      "synthesis": "ˈɑpɑ / ɑˈpɑ"
+    },
+    "ˌ": {
+      "phone": "ipa-02cc",
+      "example": "ˌ",
+      "synthesis": "ˌɑpɑˈtɑ / ɑpɑˈtɑ"
+    },
+    "ː": {
+      "phone": "ipa-02d0",
+      "example": "iː",
+      "synthesis": "i / iː"
+    },
+    "ˑ": {
+      "phone": "ipa-02d1",
+      "example": "iˑ"
+    },
+    "◌̆": {
+      "phone": "ipa-25cc-0306",
+      "example": "ă"
+    },
+    "|": {
+      "phone": "ipa-007c",
+      "example": "|",
+      "synthesis": "aa / a|a"
+    },
+    "‖": {
+      "phone": "ipa-2016",
+      "example": "‖"
+    },
+    ".": {
+      "phone": "ipa-002e",
+      "example": "a.ta"
+    },
+    "◌‿◌": {
+      "phone": "ipa-25cc-203f-25cc",
+      "example": "a‿a"
+    },
+    "˥": {
+      "phone": "ipa-02e5",
+      "pitch": [
+        5,
+        5
+      ],
+      "alternate": "e̋"
+    },
+    "˦": {
+      "phone": "ipa-02e6",
+      "pitch": [
+        4,
+        4
+      ],
+      "alternate": "é"
+    },
+    "˧": {
+      "phone": "ipa-02e7",
+      "pitch": [
+        3,
+        3
+      ],
+      "alternate": "ē"
+    },
+    "˨": {
+      "phone": "ipa-02e8",
+      "pitch": [
+        2,
+        2
+      ],
+      "alternate": "è"
+    },
+    "˩": {
+      "phone": "ipa-02e9",
+      "pitch": [
+        1,
+        1
+      ],
+      "alternate": "ȅ"
+    },
+    "ꜜ": {
+      "phone": "ipa-a71c",
+      "pitch": [
+        4,
+        4,
+        2,
+        2
+      ]
+    },
+    "ꜛ": {
+      "phone": "ipa-a71b",
+      "pitch": [
+        2,
+        2,
+        4,
+        4
+      ]
+    },
+    "˩˥": {
+      "phone": "ipa-02e9-02e5",
+      "pitch": [
+        1,
+        5
+      ],
+      "alternate": "ě"
+    },
+    "˥˩": {
+      "phone": "ipa-02e5-02e9",
+      "pitch": [
+        5,
+        1
+      ],
+      "alternate": "ê"
+    },
+    "˧˥": {
+      "phone": "ipa-02e7-02e5",
+      "pitch": [
+        3,
+        5
+      ],
+      "alternate": "e᷄"
+    },
+    "˩˧": {
+      "phone": "ipa-02e9-02e7",
+      "pitch": [
+        1,
+        3
+      ],
+      "alternate": "e᷅"
+    },
+    "˧˦˨": {
+      "phone": "ipa-02e7-02e6-02e8",
+      "pitch": [
+        3,
+        4,
+        2
+      ],
+      "alternate": "e᷈"
+    },
+    "↗": {
+      "phone": "ipa-2197",
+      "pitch": [
+        1,
+        5
+      ]
+    },
+    "↘": {
+      "phone": "ipa-2198",
+      "pitch": [
+        5,
+        1
+      ]
+    }
+  }
+}

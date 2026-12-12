@@ -1,0 +1,220 @@
+[
+  {
+    "id": "i-y",
+    "category": "vowels",
+    "title": "高前元音的圆唇对比",
+    "samples": [
+      "commons-i-01",
+      "commons-y-01"
+    ]
+  },
+  {
+    "id": "o-oe",
+    "category": "vowels",
+    "title": "半高圆唇元音的舌位前后",
+    "samples": [
+      "commons-ipa-006f-01",
+      "commons-oe-01"
+    ]
+  },
+  {
+    "id": "u-unrounded",
+    "category": "vowels",
+    "title": "高后元音的圆唇对比",
+    "samples": [
+      "commons-u-01",
+      "commons-ipa-026f-01"
+    ]
+  },
+  {
+    "id": "o-unrounded",
+    "category": "vowels",
+    "title": "半高后元音的圆唇对比",
+    "samples": [
+      "commons-ipa-006f-01",
+      "commons-ipa-0264-01"
+    ]
+  },
+  {
+    "id": "i-near",
+    "category": "vowels",
+    "title": "高前与次高近前元音",
+    "samples": [
+      "commons-i-01",
+      "commons-ipa-026a-01"
+    ]
+  },
+  {
+    "id": "u-near",
+    "category": "vowels",
+    "title": "高后与次高近后元音",
+    "samples": [
+      "commons-u-01",
+      "commons-ipa-028a-01"
+    ]
+  },
+  {
+    "id": "a-back",
+    "category": "vowels",
+    "title": "低元音的舌位前后",
+    "samples": [
+      "commons-a-01",
+      "commons-ipa-0251-01"
+    ]
+  },
+  {
+    "id": "central-vowels",
+    "category": "vowels",
+    "title": "中央元音的舌位高低",
+    "samples": [
+      "commons-ipa-025c-01",
+      "commons-ipa-0250-01"
+    ]
+  },
+  {
+    "id": "front-rounded",
+    "category": "vowels",
+    "title": "前圆唇元音的舌位高低",
+    "samples": [
+      "commons-y-01",
+      "commons-oe-01"
+    ]
+  },
+  {
+    "id": "l-lateral",
+    "category": "consonants",
+    "title": "边近音与清边擦音",
+    "samples": [
+      "commons-ipa-006c-01",
+      "commons-lateral-fricative-01"
+    ]
+  },
+  {
+    "id": "palatal-retroflex",
+    "category": "consonants",
+    "title": "龈腭与卷舌擦音",
+    "samples": [
+      "commons-ipa-0255-01",
+      "commons-retroflex-fricative-01"
+    ]
+  },
+  {
+    "id": "bilabial-stops",
+    "category": "consonants",
+    "title": "双唇塞音的清浊",
+    "samples": [
+      "commons-p-01",
+      "commons-b-01"
+    ]
+  },
+  {
+    "id": "alveolar-stops",
+    "category": "consonants",
+    "title": "齿龈塞音的清浊",
+    "samples": [
+      "commons-ipa-0074-01",
+      "commons-ipa-0064-01"
+    ]
+  },
+  {
+    "id": "labiodental-fricatives",
+    "category": "consonants",
+    "title": "唇齿擦音的清浊",
+    "samples": [
+      "commons-ipa-0066-01",
+      "commons-ipa-0076-01"
+    ]
+  },
+  {
+    "id": "dental-fricatives",
+    "category": "consonants",
+    "title": "齿擦音的清浊",
+    "samples": [
+      "commons-ipa-03b8-01",
+      "commons-ipa-00f0-01"
+    ]
+  },
+  {
+    "id": "alveolopalatal-fricatives",
+    "category": "consonants",
+    "title": "龈腭擦音的清浊",
+    "samples": [
+      "commons-ipa-0255-01",
+      "commons-ipa-0291-01"
+    ]
+  },
+  {
+    "id": "alveolar-velar-nasals",
+    "category": "consonants",
+    "title": "齿龈与软腭鼻音",
+    "samples": [
+      "commons-ipa-006e-01",
+      "commons-ipa-014b-01"
+    ]
+  },
+  {
+    "id": "bilabial-alveolar-nasals",
+    "category": "consonants",
+    "title": "双唇与齿龈鼻音",
+    "samples": [
+      "commons-ipa-006d-01",
+      "commons-ipa-006e-01"
+    ]
+  },
+  {
+    "id": "back-fricatives",
+    "category": "consonants",
+    "title": "软腭与声门擦音",
+    "samples": [
+      "commons-ipa-0078-01",
+      "commons-ipa-0068-01"
+    ]
+  },
+  {
+    "id": "stop-places",
+    "category": "consonants",
+    "title": "齿龈与软腭塞音",
+    "samples": [
+      "commons-ipa-0074-01",
+      "commons-ipa-006b-01"
+    ]
+  },
+  {
+    "id": "zh-b-p",
+    "category": "mandarin",
+    "title": "双唇塞音送气",
+    "samples": [
+      "wang-ba1",
+      "wang-pa1"
+    ]
+  },
+  {
+    "id": "zh-d-t",
+    "category": "mandarin",
+    "title": "舌尖塞音送气",
+    "samples": [
+      "wang-da1",
+      "wang-ta1"
+    ]
+  },
+  {
+    "id": "zh-g-k",
+    "category": "mandarin",
+    "title": "软腭塞音送气",
+    "samples": [
+      "wang-ge1",
+      "wang-ke1"
+    ]
+  },
+  {
+    "id": "zh-tones",
+    "category": "mandarin",
+    "title": "同一音节的四个单字调",
+    "samples": [
+      "wang-ma1",
+      "wang-ma2",
+      "wang-ma3",
+      "wang-ma4"
+    ]
+  }
+]

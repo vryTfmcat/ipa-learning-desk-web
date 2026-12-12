@@ -1,0 +1,17 @@
+.english > .card { margin-top: 1rem; }
+.english h3 { margin: 0.8rem 0 0.4rem; }
+.english label { color: var(--muted); }
+.english-sound label { display: inline-flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; }
+.english input[type="range"] { width: clamp(6rem, 14vw, 10rem); padding: 0; }
+.english input[type="text"] { color: inherit; font: inherit; padding: 0.6rem 0.8rem; border: 1px solid var(--line); border-radius: 0.5rem; background: transparent; min-width: 0; max-width: 100%; }
+#english-free-input { flex: 1 1 16rem; }
+.english-groups { display: grid; gap: 1rem; }
+.english-groups .legacy-grid { margin-top: 0; }
+.english-word { display: flex; flex-wrap: wrap; gap: 0.25rem; margin: 0.6rem 0; }
+.english-word span { display: grid; place-items: center; width: 1.8rem; min-height: 2rem; border: 1px solid var(--line); border-radius: 0.4rem; font: 1.15rem ui-monospace, monospace; }
+.english-word .cursor { outline: 1px solid currentColor; }
+.english-word .done { background: #e6f0e2; color: #254f3e; }
+.english-word.wrong .cursor { background: #f6ddd8; color: #822b24; }
+.english-progress { margin-top: 1rem; padding-top: 0.6rem; border-top: 1px solid var(--line); }
+.english dd { margin: 0 0 0.7rem; overflow-wrap: anywhere; }
+#english-keyboard:focus-visible { outline-offset: 0.25rem; }
