@@ -10,3 +10,19 @@
 .chimera-actions { margin-top: 16px; }
 #chimera-warnings { color: var(--red); overflow-wrap: anywhere; }
 #chimera-marks p { overflow-wrap: anywhere; font-family: monospace; }
+
+.sidebar { overflow-y: auto; }
+#export-ready { display: inline-block; padding-block: 5px; text-decoration: underline; }
+@media (max-width: 650px) {
+  .web-edition .sidebar-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 14px;
+    margin-top: 10px;
+  }
+  .web-edition .sidebar-bottom button { width: auto; }
+  .web-edition .sidebar-bottom .local-dot,
+  .web-edition .sidebar-bottom p,
+  .web-edition .sidebar-bottom small { display: none; }
+}
