@@ -548,13 +548,26 @@ function bind(){
   $('#quiz-next').onclick=()=>newQuestion().catch(error);
   $('#export').onclick = async () => {
     if (pending) toast('未保存的新录音不在导出包中');
+    const button = $('#export');
     try {
-      const a = document.createElement('a');
-      a.href = webEdition ? URL.createObjectURL(await (await request('/api/export')).blob()) : '/api/export';
-      a.download = 'ipa-study-backup.zip';
-      a.click();
-      if (webEdition) setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      if (webEdition) {
+        button.disabled = true;
+        const ready = $('#export-ready');
+        const previous = ready.getAttribute('href');
+        ready.hidden = true;
+        if (previous) URL.revokeObjectURL(previous);
+        ready.href = URL.createObjectURL(await (await request('/api/export')).blob());
+        ready.hidden = false;
+        ready.focus();
+        toast('备份已生成，点击「下载 ZIP 备份」保存。');
+      } else {
+        const link = document.createElement('a');
+        link.href = '/api/export';
+        link.download = 'ipa-study-backup.zip';
+        link.click();
+      }
     } catch (e) { error(e); }
+    finally { button.disabled = false; }
   };
   $('#import').onclick=()=>$('#import-file').click();$('#import-file').onchange=async()=>{const f=$('#import-file').files[0];if(!f)return;try{if(f.size>24*1024*1024)throw new Error('恢复包上限 24 MiB');const result=await(await request('/api/import',f,true)).json();state=await json('/api/state');renderRecordings();toast('已合并恢复，新增 '+result.added+' 条录音');}catch(e){error(e);}finally{$('#import-file').value='';}};
   window.addEventListener('pagehide',()=>{stop();if(recorder?.state==='recording')recorder.stop();stream?.getTracks().forEach(t=>t.stop());});
